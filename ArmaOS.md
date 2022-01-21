@@ -12,12 +12,16 @@ To get access to a computer, you need to login with username and password, eithe
 
 ![Eden Editor showing add user module settings](https://raw.githubusercontent.com/y0014984/Advanced-Equipment/master/wiki/20220121161950_1.jpg)
 
+While logged into the computer, you can logout every time by typing the `logout` command.
+
 # Commands
 ArmaOS supports a variety of commands. Some of them are very familiar to linux users, some are a little bit different. All of them have basic functionality. See this list for all available commands and their function.
 
-| armaOS command  | function |
-| --- | --- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| armaOS command  | status | usage | function |
+| --- | --- | --- | --- |
+| cd  | implemented | `cd <directory>` | change the current working directory  |
+| chat  | under construction  | `chat <ip address>` | chat with another computer |
+| clear | implemented | `clear` | clear the terminal window/delete the output buffer |
+
 
 # Filesystem

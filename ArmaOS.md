@@ -20,7 +20,7 @@ ArmaOS supports a variety of commands. Some of them are very familiar to linux u
 | command  | status | usage | function |
 | --- | --- | --- | --- |
 | cd  | implemented | `cd <directory>` | change the current working directory  |
-| chat  | under construction | `chat <ip address>` | chat with another computer |
+| chat  | re-work | `chat <ip address>` | chat with another computer |
 | clear | implemented | `clear` | clear the terminal window/delete the output buffer |
 | date | implemented | `date` | prints ingame date and time |
 | history | implemented | `history` | prints latest used command lines |

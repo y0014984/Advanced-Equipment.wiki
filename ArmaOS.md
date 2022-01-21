@@ -34,6 +34,23 @@ ArmaOS supports a variety of commands. Some of them are very familiar to linux u
 | rm | implemented | `rm <file>` | removes/deletes a file |
 | shutdown | implemented | `shutdown` | shuts down the computer |
 | standby | implemented | `standby` | activates computers standby mode |
+| echo 
+| editor
+| reboot
 
 
 # Filesystem
+Every computer starts with a basic filesystem, that means some folders in the root directory. See the list below. Every additional file that the mission creator or the player wants to have on the computer has to be put on the computer by using the add file Eden Editor Module or by creating the file live while in game.
+
+| folder/directory | usage |
+| --- | --- |
+| /bin/ | comtains user commands |
+| /sbin/ | comtains essential system commands |
+| /home/<username> | contains subfolders for avery local user |
+| /root/ | home directory of the root user |
+| /mnt/ | contains mountpoints for external filesystems |
+| /tmp/ | comtains temporary files, that are deleted upon reboot |
+
+# Eden Editor Modules
+## add file Module
+## add user Module

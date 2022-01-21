@@ -20,8 +20,20 @@ ArmaOS supports a variety of commands. Some of them are very familiar to linux u
 | armaOS command  | status | usage | function |
 | --- | --- | --- | --- |
 | cd  | implemented | `cd <directory>` | change the current working directory  |
-| chat  | under construction  | `chat <ip address>` | chat with another computer |
+| chat  | under construction | `chat <ip address>` | chat with another computer |
 | clear | implemented | `clear` | clear the terminal window/delete the output buffer |
+| date | implemented | `date` | prints ingame date and time |
+| history | implemented | `history` | prints latest used command lines |
+| ipconfig | re-work | `ipconfig` | prints current ip adresses of the computer |
+| logout | implemented | `logout` | logs you out of the computer |
+| ls | implemented | `ls` or `ls <directory>` | lists contents of directories |
+| man | implemented | `man <command>` | prints informations about given command |
+| mv | implemented | `mv <source> <destination>` | moves or renames files |
+| ping | re-work | `ping <ip address>` | tests if ip address is reachable |
+| print | implemented | `print <file>` | prints the content of a textfile |
+| rm | implemented | `rm <file>` | removes/deletes a file |
+| shutdown | implemented | `shutdown` | shuts down the computer |
+| standby | implemented | `standby` | activates computers standby mode |
 
 
 # Filesystem

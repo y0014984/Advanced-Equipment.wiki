@@ -38,6 +38,7 @@ ArmaOS supports a variety of commands. Some of them are very familiar to linux u
 | editor
 | reboot
 
+# Permissions
 
 # Filesystem
 Every computer starts with a basic filesystem, that means some folders in the root directory. See the list below. Every additional file that the mission creator or the player wants to have on the computer has to be put on the computer by using the add file Eden Editor Module or by creating the file live while in game.
@@ -46,11 +47,17 @@ Every computer starts with a basic filesystem, that means some folders in the ro
 | --- | --- |
 | /bin/ | comtains user commands |
 | /sbin/ | comtains essential system commands |
-| /home/<username> | contains subfolders for avery local user |
+| /home/ | contains subfolders for avery local user |
 | /root/ | home directory of the root user |
 | /mnt/ | contains mountpoints for external filesystems |
 | /tmp/ | comtains temporary files, that are deleted upon reboot |
 
 # Eden Editor Modules
 ## add file Module
+For every additional file thar you want to add to a computer, you need one add file Eden Editor Module, that is connected to the computer. In the module settings you define the path/filename, the content and the fileowner. There will be a global function, that allows you to add files by script. Here's an example (not implemented yet).
+
+```sqf
+private _result = [_computer, _fullFilePath, _content, _owner] call AE3_filesystem_addFileToComputer;
+```
+
 ## add user Module

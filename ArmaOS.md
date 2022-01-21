@@ -1,7 +1,19 @@
+# Terminal
+You can access every computer by using the terminal. This is a basic text-based command interface. Type `help` to get a list of availble commands. Type `man <command>` to get a baisc description of the command. You can't quit the terminal by hitting ESC key. Instead use the exit button in the lower right corner. Beside this button is a button to toggle through the available keyboard layouts. Due to technical reasons the set keyboard layout is not synced to your real world keyboard layout. You can set your default keyboard layout in the user related CBA settings for Advanced Equipment 3.
+
+The terminal title bar shows basic informations about the used armaOS version and the battery state. If you want to shutdown the computer or activate the standby function, use the corresponding terminal commands `shutdown` and `standby`.
+
 # Authentication
 To get access to a computer, you need to login with username and password, either directly or via ssh from another computer. The local users are assigned in Eden Editor via the addUser Module. You will need one Module for each user on the computer. You need to define a username and a password. Don't forget to connect the module to the computer.
 
 ![Eden Editor showing add user module settings](https://raw.githubusercontent.com/y0014984/Advanced-Equipment/master/wiki/20220121161950_1.jpg)
 
 # Commands
+ArmaOS supports a variety of commands. Some of them are very familiar to linux users, some are a little bit different. All of them have basic functionality. See this list for all available commands and their function.
+
+| armaOS command  | function |
+| --- | --- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
 # Filesystem

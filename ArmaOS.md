@@ -44,7 +44,7 @@ ArmaOS supports a variety of commands. Some of them are very familiar to linux u
 Every computer starts with a basic filesystem, that means some folders in the root directory. See the list below. Every additional file that the mission creator or the player wants to have on the computer has to be put on the computer by using the add file Eden Editor Module or by creating the file live while in game.
 
 | folder/directory | permissions | usage |
-| --- | --- |
+| --- | --- | --- |
 | /bin/ | root and users | comtains user commands |
 | /sbin/ | root | comtains essential system commands |
 | /home/ | root (users in subfolders) | contains subfolders for avery local user |

@@ -37,7 +37,7 @@ ArmaOS supports a variety of commands. Some of them are very familiar to linux u
 | edit | planned | `edit <file>` | texteditor for text files |
 | reboot | planned | `reboot` | rebooting the computer |
 | hostname | planned | `hostname` or `hostname <ip address>` | print computers dns name |
-| ssh | planned | `ssh <ip address>` | remotely log into another computer an the network |
+| ssh | planned | `ssh <ip address>` | log into another computer on the network |
 | find | planned | `find <text>` | find a file by filename or file content |
 | chuser | planned | `chuser <username>` | change the actual user |
 

@@ -57,6 +57,11 @@ Every computer starts with a basic filesystem, that means some folders in the ro
 For every additional file thar you want to add to a computer, you need one add file Eden Editor Module, that is connected to the computer. In the module settings you define the path/filename, the content and the fileowner. There will be a global function, that allows you to add files by script. Here's an example (not implemented yet).
 
 ```sqf
+private _computer = cursorObject;
+private _fullFilePath = "/home/user1/desktop/secret.txt";
+private _content = "My darkest secret is black.";
+private _owner = "user1";
+
 private _result = [_computer, _fullFilePath, _content, _owner] call AE3_filesystem_addFileToComputer;
 ```
 

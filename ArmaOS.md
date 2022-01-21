@@ -34,9 +34,13 @@ ArmaOS supports a variety of commands. Some of them are very familiar to linux u
 | rm | implemented | `rm <file>` | removes/deletes a file |
 | shutdown | implemented | `shutdown` | shuts down the computer |
 | standby | implemented | `standby` | activates computers standby mode |
-| echo 
-| editor
-| reboot
+| edit | planned | `edit <file>` | texteditor for text files |
+| reboot | planned | `reboot` | rebooting the computer |
+| hostname | planned | `hostname` or `hostname <ip address>` | print computers dns name |
+| ssh | planned | `ssh <ip address>` | remotely log into another computer an the network |
+| find | planned | `find <text>` | find a file by filename or file content |
+| chuser | planned | `chuser <username>` | change the actual user |
+
 
 ![ArmaOS Terminal commands](https://raw.githubusercontent.com/y0014984/Advanced-Equipment/master/wiki/20220121180929_1.jpg)
 

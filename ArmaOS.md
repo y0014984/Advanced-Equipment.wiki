@@ -52,9 +52,11 @@ Every computer starts with a basic filesystem, that means some folders in the ro
 | /mnt/ | contains mountpoints for external filesystems |
 | /tmp/ | comtains temporary files, that are deleted upon reboot |
 
+Perhaps there will other kinds of filesystems like on usb sticks. They wont have the default folders but you will still be able to create, delete, rename oder move files and folders. 
+
 # Eden Editor Modules
 ## add file Module
-For every additional file thar you want to add to a computer, you need one add file Eden Editor Module, that is connected to the computer. In the module settings you define the path/filename, the content and the fileowner. There will be a global function, that allows you to add files by script. Here's an example (not implemented yet).
+For every additional file thar you want to add to a computer, you need one add file Eden Editor Module, that is connected to the computer. In the module settings you define the path/filename, the content and the fileowner. There will be a global function, that allows you to add files by script. Here's an example (not yet implemented).
 
 ```sqf
 private _computer = cursorObject;
@@ -65,4 +67,17 @@ private _owner = "user1";
 private _result = [_computer, _fullFilePath, _content, _owner] call AE3_filesystem_addFileToComputer;
 ```
 
+If the user does not exist before the file is created, the command will fail. Check the `_result` variable for the success status. If the file already exists the command will also fail (Or the file will be overwritten. This isn't decided yet).
+
 ## add user Module
+There will be only one default user on every computer, that is the root user. Besides that every additional user must be created on the device by using the add user Eden Editor Module and syncing it to the computer. If you want to add additional users on startup or on runtime, use code like in this example (not yet implemented).
+
+```sqf
+private _computer = cursorObject;
+private _username = "user1";
+private _password = "keepersfinders";
+
+private _result = [_computer, _fullFilePath, _content, _owner] call AE3_filesystem_addUserToComputer;
+```
+
+For every added user a home folder in the /home/ directory will be automatically created. If the user already exists, the command fails or the user will be replaced. (Isn't decided yet.) Always check `_result` for the success status.

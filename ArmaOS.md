@@ -38,7 +38,10 @@ ArmaOS supports a variety of commands. Some of them are very familiar to linux u
 | editor
 | reboot
 
+![ArmaOS Terminal commands](https://raw.githubusercontent.com/y0014984/Advanced-Equipment/master/wiki/20220121180929_1.jpg)
+
 # Permissions
+The file location in the base filesystem decides about the permissions to access an individual file oder folder. See the filesystem list for further informations. The exact implementation isn't decided yet. Perhaps there will be detailed file permissions.
 
 # Filesystem
 Every computer starts with a basic filesystem, that means some folders in the root directory. See the list below. Every additional file that the mission creator or the player wants to have on the computer has to be put on the computer by using the add file Eden Editor Module or by creating the file live while in game.
@@ -79,5 +82,7 @@ private _password = "keepersfinders";
 
 private _result = [_computer, _fullFilePath, _content, _owner] call AE3_filesystem_addUserToComputer;
 ```
+
+![Eden Editor showing add file module settings](https://raw.githubusercontent.com/y0014984/Advanced-Equipment/master/wiki/20220121180807_1.jpg)
 
 For every added user a home folder in the /home/ directory will be automatically created. If the user already exists, the command fails or the user will be replaced. (Isn't decided yet.) Always check `_result` for the success status.

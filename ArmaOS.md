@@ -17,7 +17,7 @@ While logged into the computer, you can logout every time by typing the `logout`
 # Commands
 ArmaOS supports a variety of commands. Some of them are very familiar to linux users, some are a little bit different. All of them have basic functionality. See this list for all available commands and their function.
 
-| armaOS command  | status | usage | function |
+| command  | status | usage | function |
 | --- | --- | --- | --- |
 | cd  | implemented | `cd <directory>` | change the current working directory  |
 | chat  | under construction | `chat <ip address>` | chat with another computer |

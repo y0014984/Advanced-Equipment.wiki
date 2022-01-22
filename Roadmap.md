@@ -7,6 +7,7 @@
 | CBA Settings - Terminal Keyboard Layout | ☐ open |
 | Wiki pages with basic mod description | ☐ partially |
 | Tested multiplayer | ☐ open |
+| Serialization | ☐ open |
 
 
 ## ArmaOS

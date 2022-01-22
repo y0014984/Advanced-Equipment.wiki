@@ -40,6 +40,7 @@
 | Some assets habe battery feature (eg. Laptop) | ☐ rework |
 | diesel generator device | ☐ rework |
 | sun collector device | ☐ open |
+| battery Device | ☐ open |
 | connect power generators to consumer devices | ☐ rework |
 | power status controls device functionality (on/off) | ☐ rework |
 | device status switchable (on/off/standby and so on) | ☐ rework |

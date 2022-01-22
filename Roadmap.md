@@ -28,6 +28,10 @@
 | Login to remote computer (ssh) | ☐ open |
 | STRG+C to cancel current input | ☐ open |
 | user/computer in prompt: user@device:@/users/user> | ☐ open |
+| every user has it's own home directory | ☐ open |
+| basic permission management | ☐ open |
+| show hostname/computername | ☐ open |
+| dns lookup (ip address to hostname) | ☐ open |
 
 ## Power Management
 | Feature/Function | Status |
@@ -77,6 +81,10 @@
 | --- | --- |
 | Localization (all european) | planned |
 | terminal style as CBA setting | planned |
+| custom ACE interaction icons | planned |
+| multiple color variants for rugged models | planned |
+| power LEDs on equipment | planned |
+| Eden Editor Modules usable in ZEUS | planned |
 
 ## ArmaOS
 | Feature/Function | Status |
@@ -88,11 +96,26 @@
 | toggle button: different terminal styles (font, color background, color font, cursor type) | planned |
 | Keyboard Layouts (all european) | planned |
 | custom font to create a cursor block | planned |
+| enhanced permission management | planned |
+| chat function | planned |
+| show images/pictures in files | planned |
+| file transfer function (eg. to usb-stick oder another computer) | planned |
+
+## Power Management
+| Feature/Function | Status |
+| --- | --- |
+| visable cables (ropes) | planned |
+
+## Asset Handling (Lamps)
+| Feature/Function | Status |
+| --- | --- |
+| automatic light movements (searchlight) | planned |
 
 
-
-
-
+## Asset Handling (Fold/Unfold)
+| Feature/Function | Status |
+| --- | --- |
+| custom models with animations instead of model replacement | planned |
 
 # Second Major Update v1.2
 | Feature/Function | Status |
@@ -100,4 +123,7 @@
 | Keyboard Layouts (all asian) | planned |
 | Localization (all asian) | planned |
 | colored terminal (prompt, commands, etc.) | planned |
+| Control other devices with armaOS functions (drone etc.) | planned |
+| see carma feeds on monitors | planned |
+| Telefone to Radio Transmisstions with satallites or antennas | planned |
 

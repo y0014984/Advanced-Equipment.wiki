@@ -13,8 +13,8 @@
 | Feature/Function | Status |
 | --- | --- |
 | Eden Editor Asset - Laptop | ☑ done |
-| Eden Editor Module - add file | ☑ done |
-| Eden Editor Module - add user | ☑ done |
+| Eden Editor Module - add file | ☐ rework |
+| Eden Editor Module - add user | ☐ rework |
 | Open/Close Terminal | ☑ done |
 | Typical In-Line Terminal | ☑ done |
 | Change Terminal Keyboard Layout | ☑ done |

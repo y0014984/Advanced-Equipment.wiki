@@ -1,8 +1,6 @@
 # Initial Release v1.0
 
-## Minimum Feature Set
-
-### General
+## General
 | Feature/Function | Status |
 | --- | --- |
 | Localization (english/german) | ☐ partially |
@@ -11,7 +9,7 @@
 | Tested multiplayer | ☐ open |
 
 
-### ArmaOS
+## ArmaOS
 | Feature/Function | Status |
 | --- | --- |
 | Eden Editor Asset - Laptop | ☑ done |
@@ -31,7 +29,7 @@
 | STRG+C to cancel current input | ☐ open |
 | user/computer in prompt: user@device:@/users/user> | ☐ open |
 
-### Power Management
+## Power Management
 | Feature/Function | Status |
 | --- | --- |
 | Every asset consumes power | ☐ rework |
@@ -45,7 +43,7 @@
 | see power status in ArmaOS terminal (Battery/Mains) | ☐ rework |
 | see battery level in percent in ArmaOS temrianl | ☐ rework |
 
-### Network Management
+## Network Management
 | Feature/Function | Status |
 | --- | --- |
 | Every network device has a local ip address | ☐ rework |
@@ -53,7 +51,7 @@
 | computers and routers can be connected together | ☐ rework |
 | computers can ping each other on the network | ☐ rework |
 
-### Asset Handling (Lamps)
+## Asset Handling (Lamps)
 | Feature/Function | Status |
 | --- | --- |
 | turn on/off lamp | ☐ open |
@@ -61,7 +59,7 @@
 | rotate/tilt lamp | ☐ open |
 | supported assets | see list |
 
-### Asset Handling (Fold/Unfold)
+## Asset Handling (Fold/Unfold)
 | Feature/Function | Status |
 | --- | --- |
 | Eden Editor Module to define fold/unfold | ☐ open |
@@ -74,13 +72,13 @@
 
 # First Major Update v1.1
 
-### General
+## General
 | Feature/Function | Status |
 | --- | --- |
 | Localization (all european) | planned |
 | terminal style as CBA setting | planned |
 
-### ArmaOS
+## ArmaOS
 | Feature/Function | Status |
 | --- | --- |
 | search for filenames/contents (find) | planned |

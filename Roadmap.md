@@ -34,6 +34,7 @@
 | show hostname/computername | ☐ open |
 | dns lookup (ip address to hostname) | ☐ open |
 | changing all commands to linux commands | ☐ open |
+| whoami command or username in prompt | ☐ open |
 
 ## Power Management
 | Feature/Function | Status |
@@ -103,6 +104,10 @@
 | chat function | planned |
 | show images/pictures in files | planned |
 | file transfer function (eg. to usb-stick oder another computer) | planned |
+| portscanner command | planned |
+| hacking command and mini games | planned |
+| keylogger command or device | planned |
+| ps command to analyse processes | planned |
 
 ## Power Management
 | Feature/Function | Status |

@@ -33,6 +33,7 @@
 | basic permission management | ☐ open |
 | show hostname/computername | ☐ open |
 | dns lookup (ip address to hostname) | ☐ open |
+| changing all commands to linux commands | ☐ open |
 
 ## Power Management
 | Feature/Function | Status |

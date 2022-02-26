@@ -14,8 +14,8 @@
 | Feature/Function | Status |
 | --- | --- |
 | Eden Editor Asset - Laptop | ☑ done |
-| Eden Editor Module - add file | ☐ rework |
-| Eden Editor Module - add user | ☐ rework |
+| Eden Editor Module - add file | ☑ done |
+| Eden Editor Module - add user | ☑ done |
 | Open/Close Terminal | ☑ done |
 | Typical In-Line Terminal | ☑ done |
 | Change Terminal Keyboard Layout | ☑ done |
@@ -29,8 +29,8 @@
 | Login to remote computer (ssh) | ☐ open |
 | STRG+C to cancel current input | ☐ open |
 | user/computer in prompt: user@device:@/users/user> | ☐ open |
-| every user has it's own home directory | ☐ open |
-| basic permission management | ☐ open |
+| every user has it's own home directory | ☑ done |
+| basic permission management | ☑ done |
 | show hostname/computername | ☐ open |
 | dns lookup (ip address to hostname) | ☐ open |
 | changing all commands to linux commands | ☐ open |
@@ -40,14 +40,14 @@
 | Feature/Function | Status |
 | --- | --- |
 | Every asset consumes power | ☐ rework |
-| Some assets habe battery feature (eg. Laptop) | ☐ rework |
-| diesel generator device | ☐ rework |
+| Some assets habe battery feature (eg. Laptop) | ☑ done |
+| diesel generator device | ☑ done |
 | sun collector device | ☐ open |
-| battery Device | ☐ open |
-| connect power generators to consumer devices | ☐ rework |
-| power status controls device functionality (on/off) | ☐ rework |
-| device status switchable (on/off/standby and so on) | ☐ rework |
-| check power/battery status on every device | ☐ rework |
+| battery Device | ☑ done |
+| connect power generators to consumer devices | ☑ done |
+| power status controls device functionality (on/off) | ☑ done |
+| device status switchable (on/off/standby and so on) | ☑ done |
+| check power/battery status on every device | ☑ done |
 | see power status in ArmaOS terminal (Battery/Mains) | ☐ rework |
 | see battery level in percent in ArmaOS temrianl | ☐ rework |
 
@@ -62,9 +62,9 @@
 ## Asset Handling (Lamps)
 | Feature/Function | Status |
 | --- | --- |
-| turn on/off lamp | ☐ open |
-| retract/extend lamp | ☐ open |
-| rotate/tilt lamp | ☐ open |
+| turn on/off lamp | ☑ done |
+| retract/extend lamp | ☑ done |
+| rotate/tilt lamp | ☑ done |
 | supported assets | see list |
 
 ## Asset Handling (Fold/Unfold)
@@ -74,8 +74,8 @@
 | build animation | ☐ open |
 | positioning helper | ☐ open |
 | accessable fold/unfold action | ☐ open |
-| accessable drag/carry action | ☐ open |
-| loadable assets | ☐ open |
+| accessable drag/carry action | ☑ done |
+| loadable assets | ☑ done |
 | predefined special assets (rugged) | see list |
 
 # First Major Update v1.1

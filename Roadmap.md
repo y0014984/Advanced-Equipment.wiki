@@ -28,7 +28,7 @@
 | Rename/Move/Delete files (mv/rm) | ☑ done |
 | Login to remote computer (ssh) | ☐ open |
 | STRG+C to cancel current input | ☐ open |
-| user/computer in prompt: user@device:@/users/user> | ☐ open |
+| user/computer in prompt: user@device:@/users/user> | ☑ done |
 | every user has it's own home directory | ☑ done |
 | basic permission management | ☑ done |
 | show hostname/computername | ☐ open |

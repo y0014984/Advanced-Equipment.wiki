@@ -34,7 +34,7 @@
 | show hostname/computername | ☐ open |
 | dns lookup (ip address to hostname) | ☐ open |
 | changing all commands to linux commands | ☐ open |
-| whoami command or username in prompt | ☐ open |
+| whoami command or username in prompt | ☑ done |
 
 ## Power Management
 | Feature/Function | Status |

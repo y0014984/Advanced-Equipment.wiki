@@ -1,4 +1,4 @@
-If you add a file to a computer via the addFile module, you will be able to flag that file as code. Now you can set the file input to something like this. This example takes a text user input and uses the hint command to show a notification with that custom text.
+If you add a file to a computer via the addFile module, you will be able to flag that file as code. Now you can set the file input to something like this. This example takes a text user input and uses the Arma 3 `hint` command to dispaly a notification with that custom text.
 
 ```sqf
 params['_computer', '_options'];
@@ -7,3 +7,7 @@ output = [_computer] call AE3_armaos_fnc_shell_stdin; hint output;
 ```
 
 ![Eden Editor showing addFile module with code example](https://raw.githubusercontent.com/y0014984/Advanced-Equipment/master/wiki/20221018144235_1.jpg)
+
+In Arma you can execute the file like in this screenshot.
+
+![armaOS stdin and stdout example](https://raw.githubusercontent.com/y0014984/Advanced-Equipment/master/wiki/20221018145217_1.jpg)

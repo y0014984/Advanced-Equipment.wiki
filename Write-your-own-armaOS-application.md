@@ -6,3 +6,4 @@ params['_computer', '_options'];
 output = [_computer] call AE3_armaos_fnc_shell_stdin; hint output;
 ```
 
+![Eden Editor showing addFile module with code example](https://raw.githubusercontent.com/y0014984/Advanced-Equipment/master/wiki/20221018144235_1.jpg)

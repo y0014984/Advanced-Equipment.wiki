@@ -1,4 +1,4 @@
-If you add a file to a computer via the addFile module, you will be able to flag that file as code. Now you can set the file input to something like this. This example takes a text user input and uses the Arma 3 `hint` command to dispaly a notification with that custom text.
+If you add a file to a computer via the addFile module, you will be able to flag that file as code. Now you can set the file input to something like this. This example takes a user text input and uses the Arma 3 `hint` command to display a notification with that custom text.
 
 ```sqf
 params['_computer', '_options'];

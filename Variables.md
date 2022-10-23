@@ -51,17 +51,14 @@
 * `AE3_power_powerMax`
 * `AE3_power_internalBattery`
 * `AE3_power_powerConsumption`
+* `AE3_power_powerConsumptionState`
 * `AE3_power_standbyConsumption`
 * `AE3_power_fnc_turnOn`
 * `AE3_power_fnc_turnOff`
 * `AE3_power_fnc_standby`
 * `AE3_power_fnc_standbyOff` --> wrong variable in `fnc_initDevice.sqf`???
-
-
-
-
-
-
+* `AE3_power_orientationFnc`
+* `AE3_power_height`
 
 # Interaction Devices
 * `AE3_interaction_closeState`

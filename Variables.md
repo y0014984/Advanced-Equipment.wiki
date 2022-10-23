@@ -27,7 +27,7 @@
 * `AE3_terminalKeyboardLayout` (STRING defining current keyboard layout, like `"US"` or `"DE"`) >> should be migrated into AE3_terminal
 
 # Namespace Power Devices
-* `AE3_power_powerState` (== `1` if turned on, else `0`)
+* `AE3_power_powerState` (== `1` if turned on, `0` if turned off `2` if on standby)
 * `AE3_power_connectedDevices` (ARRAY of connected devices, like `[???]`)
 * `AE3_power_internal` (OBJECT referencing current internal battery or `false` if not existing)
 

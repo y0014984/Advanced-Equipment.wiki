@@ -23,13 +23,61 @@
 * `AE3_Links` (HASHMAP of available commands with format `[_name, [_path, _description, _man]`)
 * `AE3_Userlist` (HASHMAP of users with format `[_user, _pwd]`)
 * `AE3_ipAddress` (STRING containing IP address like `"127.0.0.1"`) (DEPRECATED?)
-* `AE3_network_address`
 * `AE3_terminalKeyboardLayout` (STRING defining current keyboard layout, like `"US"` or `"DE"`) >> should be migrated into AE3_terminal
 
 # Namespace Power Devices
+* `AE3_power_mutex`
 * `AE3_power_powerState` (== `1` if turned on, `0` if turned off `2` if on standby)
-* `AE3_power_connectedDevices` (ARRAY of connected devices, like `[???]`)
+* `AE3_power_parent` (OBJECT / only in case of internal battery?)
+* `AE3_power_connectedDevices` (ARRAY of OBJECTS, like `[???]`)
 * `AE3_power_internal` (OBJECT referencing current internal battery or `false` if not existing)
+* `AE3_power_fnc_turnOnWrapper`
+* `AE3_power_fnc_turnOffWrapper`
+* `AE3_power_fnc_standbyWrapper`
+* `AE3_power_fnc_turnOnCondition`
+* `AE3_power_fnc_turnOffCondition`
+* `AE3_power_fnc_standbyCondition`
+* `AE3_power_powerCapacity` (NUMBER)
+* `AE3_power_powerReq`
+* `AE3_power_generatorHandle`
+* `AE3_power_batteryCapacity`
+* `AE3_power_batteryLevel`
+* `AE3_power_recharging`
+* `AE3_power_powerCableDevice`
+* `AE3_power_powerDraw`
+* `AE3_power_fuelCapacity`
+* `AE3_power_fuelConsumption`
+* `AE3_power_fuelLevel`
+* `AE3_power_powerMax`
+* `AE3_power_internalBattery`
+* `AE3_power_powerConsumption`
+* `AE3_power_standbyConsumption`
+* `AE3_power_fnc_turnOn`
+* `AE3_power_fnc_turnOff`
+* `AE3_power_fnc_standby`
+* `AE3_power_fnc_standbyOff` --> wrong variable in `fnc_initDevice.sqf`???
+
+
+
+
+
+
+
+# Interaction Devices
+* `AE3_interaction_closeState`
+* `AE3_interaction_fnc_open`
+* `openActionCondition`
+* `AE3_interaction_fnc_openWrapper`
+* `AE3_interaction_fnc_close`
+* `closeActionCondition`
+* `AE3_interaction_fnc_closeWrapper`
+
+# Network Devices
+* `AE3_network_children` (ARRAY of OBJECTS)
+* `AE3_network_parent` (OBJECT)
+* `AE3_network_address` (ARRAY containing ip address in format `[127, 0, 0, 1]`)
+* `AE3_network_addressCatch` (HASHMAP)
+* `AE3_network_addressCounter`
 
 # Namespace Display/Dialog or Control
 * `AE3_computer` (OBJECT referencing a computer)

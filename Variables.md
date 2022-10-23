@@ -35,3 +35,9 @@
 * `AE3_computer` (OBJECT referencing a computer)
 * `AE3_handleUpdateBatteryStatus` (SCRIPTHANDLE referencing the update battery status script, that is running in a while loop)
 
+# uiNamespace
+* `AE3_activeEquipment`
+* `AE3_animationMain`
+* `AE3_animationModifiedShift`
+* `AE3_animationModifiedCtrl`
+* `AE3_animationModifiedAlt`

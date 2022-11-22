@@ -58,7 +58,7 @@ ArmaOS supports a variety of commands. Some of them are very familiar to linux u
 | crack | implemented | `crack -a [algorythm] -m [mode] [text]` | cracks encrypted messages |
 | crypto | implemented | `crypto -a [algorythm] -k [key] -m [mode] [text]` | encrypts/decrypts messages |
 
-![ArmaOS Terminal commands](https://raw.githubusercontent.com/y0014984/Advanced-Equipment/master/wiki/20220121180929_1.jpg)
+![20221122130330_1](https://user-images.githubusercontent.com/50139270/203309448-7111355c-fb75-4295-b085-dafa36e97e9f.jpg)
 
 # Permissions
 Every directory and file has a owner and permissions for executing, reading and writing a file, respectively enter a folder, read and write it's sub-elements. These permissions are defined for the owner and for every other user. Examples:
@@ -88,6 +88,8 @@ Every computer starts with a basic filesystem, that means some folders in the ro
 | /sys/ | `drwxr-x root` | system files |
 | /tmp/ | `drwxrwx root` | contains temporary files |
 | /var/ | `drwxr-x root` | contains logfiles and other stuff |
+
+![20221122130256_1](https://user-images.githubusercontent.com/50139270/203309518-d2191d8a-2dee-4581-bac2-a8c782705061.jpg)
 
 Perhaps there will other kinds of filesystems like on usb sticks. They wont have the default folders but you will still be able to create, delete, rename oder move files and folders. 
 

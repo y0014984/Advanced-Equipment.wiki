@@ -1,3 +1,10 @@
+# AE3 Computer
+![20221122115132_1_crop](https://user-images.githubusercontent.com/50139270/203297206-1b067b4d-4ae2-448c-95f2-67ea1a78896f.png)
+
+First you need to power on the Computer via ACE3 Interaction. If it's a laptop, you first need to open it. Then you can access armaOS via ACE3 Interaction.
+
+![armaOS-Startup-Procedure](https://user-images.githubusercontent.com/50139270/203300052-ce4c09be-f1f3-42a4-b428-705e0e10541d.png)
+
 # Terminal
 You can access every computer by using the terminal. This is a basic text-based command interface. Type `help` to get a list of availble commands. Type `man <command>` to get a basic description of the command. You can't quit the terminal by hitting ESC key. Instead use the exit button in the lower right corner. 
 

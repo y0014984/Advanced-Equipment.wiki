@@ -1,12 +1,13 @@
 # Initial Release v1.0
+Attention: This plan is quite old and it changes very often what's the next thing to implement.
 
 ## General
 | Feature/Function | Status |
 | --- | --- |
-| Localization (english/german) | ☐ partially |
-| CBA Settings - Terminal Keyboard Layout | ☐ open |
-| Wiki pages with basic mod description | ☐ partially |
-| Tested multiplayer | ☐ open |
+| Localization (english/german) | ☑ done |
+| CBA Settings - Terminal Keyboard Layout | ☑ done |
+| Wiki pages with basic mod description | ☑ done |
+| Tested multiplayer | ☑ done |
 | Serialization | ☐ open |
 
 
@@ -39,25 +40,24 @@
 ## Power Management
 | Feature/Function | Status |
 | --- | --- |
-| Every asset consumes power | ☐ rework |
+| Every asset consumes power | ☑ done |
 | Some assets habe battery feature (eg. Laptop) | ☑ done |
 | diesel generator device | ☑ done |
-| sun collector device | ☐ open |
+| sun collector device | ☑ done |
 | battery Device | ☑ done |
 | connect power generators to consumer devices | ☑ done |
 | power status controls device functionality (on/off) | ☑ done |
 | device status switchable (on/off/standby and so on) | ☑ done |
 | check power/battery status on every device | ☑ done |
-| see power status in ArmaOS terminal (Battery/Mains) | ☐ rework |
-| see battery level in percent in ArmaOS temrianl | ☐ rework |
+| see battery level in ArmaOS terminal | ☑ done |
 
 ## Network Management
 | Feature/Function | Status |
 | --- | --- |
-| Every network device has a local ip address | ☐ rework |
-| routers provide network and dhcp | ☐ rework |
-| computers and routers can be connected together | ☐ rework |
-| computers can ping each other on the network | ☐ rework |
+| Every network device has a local ip address | ☑ done |
+| routers provide network and dhcp | ☑ done |
+| computers and routers can be connected together | ☑ done |
+| computers can ping each other on the network | ☑ done |
 
 ## Asset Handling (Lamps)
 | Feature/Function | Status |
@@ -86,21 +86,21 @@
 | Localization (all european) | planned |
 | terminal style as CBA setting | planned |
 | custom ACE interaction icons | planned |
-| multiple color variants for rugged models | planned |
+| multiple color variants for rugged models | ☑ done |
 | power LEDs on equipment | planned |
 | Eden Editor Modules usable in ZEUS | planned |
 
 ## ArmaOS
 | Feature/Function | Status |
 | --- | --- |
-| search for filenames/contents (find) | planned |
+| search for filenames/contents (find) | ☑ done |
 | switch user (chuser) | planned |
-| file encryption/decrpytion | planned |
+| file encryption/decrpytion | ☑ done |
 | terminal: tab completion | planned |
 | toggle button: different terminal styles (font, color background, color font, cursor type) | planned |
 | Keyboard Layouts (all european) | planned |
 | custom font to create a cursor block | planned |
-| enhanced permission management | planned |
+| enhanced permission management | ☑ done |
 | chat function | planned |
 | show images/pictures in files | planned |
 | file transfer function (eg. to usb-stick oder another computer) | planned |
@@ -130,8 +130,8 @@
 | --- | --- |
 | Keyboard Layouts (all asian) | planned |
 | Localization (all asian) | planned |
-| colored terminal (prompt, commands, etc.) | planned |
+| colored terminal (prompt, commands, etc.) | ☑ done |
 | Control other devices with armaOS functions (drone etc.) | planned |
-| see carma feeds on monitors | planned |
+| see camera feeds on monitors | planned |
 | Telefone to Radio Transmisstions with satallites or antennas | planned |
 

@@ -64,11 +64,12 @@ ArmaOS supports a variety of commands. Some of them are very familiar to linux u
 Every directory and file has a owner and permissions for executing, reading and writing a file, respectively enter a folder, read and write it's sub-elements. These permissions are defined for the owner and for every other user. Examples:
 
 | permissions | type | owner | permissions owner | permissions other |
-| drwxrwx root | directory | root | read, write, enter | read, write, enter |
-| -rwx--- admin | file | admin | read, write, execute | no permissions |
-| -rw-r-- guest | file | guest | read, write | read |
-| dr-xr-x stavros | directory | stavros | read, enter | read, enter |
-| ------- phantom | file | phantom | no permissions | no permissions |
+| --- | --- | --- | --- | --- |
+| `drwxrwx root` | directory | root | read, write, enter | read, write, enter |
+| `-rwx--- admin` | file | admin | read, write, execute | no permissions |
+| `-rw-r-- guest` | file | guest | read, write | read |
+| `dr-xr-x stavros` | directory | stavros | read, enter | read, enter |
+| `------- phantom` | file | phantom | no permissions | no permissions |
 
 Keep in mind, there is a `root` user, that doesn't neet any permissions.
 

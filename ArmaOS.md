@@ -99,11 +99,18 @@ For every additional file thar you want to add to a computer, you need one add f
 
 ```sqf
 private _computer = cursorObject;
-private _fullFilePath = "/home/user1/desktop/secret.txt";
-private _content = "My darkest secret is black.";
-private _owner = "user1";
 
-private _result = [_computer, _fullFilePath, _content, _owner] call AE3_filesystem_addFileToComputer;
+private _ptr = []; // current working dir; not necessary in this case
+private _filesystem = _computer getVariable "AE3_filesystem"; // the complete filesystem of a computer
+private _path = "/tmp/new/example.txt";
+private _content = "Lorem ipsum dolor amet";
+private _user = "root"; // The user that performs the action/adds the file
+private _owner = "admin"; // the final owner of the file
+private _permissions = [[true, true, true], [true, true, false]]; // ownerX, ownerR, ownerW, otherX, otherR, otherW
+
+[_ptr, _filesystem, _path, _content, _user, _owner, _permissions] call AE3_filesystem_fnc_createFile;
+
+_computer setVariable ["AE3_filesystem", _filesystem]; // write filesystem back to computer
 ```
 
 If the user does not exist before the file is created, the command will fail. Check the `_result` variable for the success status. If the file already exists the command will also fail (Or the file will be overwritten. This isn't decided yet).

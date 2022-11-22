@@ -17,7 +17,7 @@ You can access the recently used commands with the up and down arrow keys or by 
 # Authentication
 To get access to a computer, you need to login with a username and password, either directly or via ssh from another computer (ssh not implemented yet). The local users are assigned to the computer in Eden Editor via the addUser Module. You will need one Module for each user on the computer. You need to define a username and a password. Don't forget to connect the module to the computer.
 
-![armaOS-Startup-Procedure](https://user-images.githubusercontent.com/50139270/203303103-393c1df5-6d54-4094-82cd-39deb45b43ce.png)
+![armaOS-AddUserModule](https://user-images.githubusercontent.com/50139270/203305074-34ca6e70-fb5a-4b7c-9b53-791d9ddfe910.png)
 
 While logged into the computer, you can logout every time by typing the `exit` command. This brings you back to the login and you could log in as another user.
 

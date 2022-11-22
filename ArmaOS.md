@@ -95,8 +95,11 @@ Perhaps there will other kinds of filesystems like on usb sticks. They wont have
 
 # Eden Editor Modules
 ## Add File Module
-For every additional file thar you want to add to a computer, you need one add file Eden Editor Module, that is connected to the computer. In the module settings you define the path/filename, the content and the fileowner. There will be a global function, that allows you to add files by script. Here's an example (not yet implemented).
+For every additional file that you want to add to a computer, you need one Add File Module in the Eden Editor, that is connected to the computer. In the module settings you define the path/filename, the content, the fileowner and the permissions. Also you can define if the content is a script by ticking the `Is code?` checkbox. In that case the content of the text filed is handled as a script. By that you can create your own armaOS executables. See [here](https://github.com/y0014984/Advanced-Equipment/wiki/Write-your-own-armaOS-application) for an example.
 
+![armaOS-AddFileModule](https://user-images.githubusercontent.com/50139270/203314281-e99637f5-0048-4cf9-879d-404d2b9e56d2.png)
+
+There is also a global function, that allows you to add files by script. Here's an example.
 ```sqf
 private _computer = cursorObject;
 
@@ -113,21 +116,10 @@ private _permissions = [[true, true, true], [true, true, false]]; // ownerX, own
 _computer setVariable ["AE3_filesystem", _filesystem]; // write filesystem back to computer
 ```
 
-If the user does not exist before the file is created, the command will fail. Check the `_result` variable for the success status. If the file already exists the command will also fail (Or the file will be overwritten. This isn't decided yet).
-
 ## Add Directory Module
+The Add Directory Module works in a similar manner like the Add File Module, except that it creates folders instead of files and that you don't define any content.
 
 ## Add User Module
-There will be only one default user on every computer, that is the root user. Besides that every additional user must be created on the device by using the add user Eden Editor Module and syncing it to the computer. If you want to add additional users on startup or on runtime, use code like in this example (not yet implemented).
+There will be only one default user on every computer, that is the root user. Besides that every additional user must be created on the device by using the add user Eden Editor Module and syncing it to the computer.
 
-```sqf
-private _computer = cursorObject;
-private _username = "user1";
-private _password = "keepersfinders";
-
-private _result = [_computer, _fullFilePath, _content, _owner] call AE3_filesystem_addUserToComputer;
-```
-
-![Eden Editor showing add file module settings](https://raw.githubusercontent.com/y0014984/Advanced-Equipment/master/wiki/20220121180807_1.jpg)
-
-For every added user a home folder in the /home/ directory will be automatically created. If the user already exists, the command fails or the user will be replaced. (Isn't decided yet.) Always check `_result` for the success status.
+![armaOS-AddUserModule](https://user-images.githubusercontent.com/50139270/203314704-8f10fb3b-a3d5-406b-b87d-fd095e61735d.png)

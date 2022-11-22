@@ -6,11 +6,11 @@ First you need to power on the Computer via ACE3 Interaction. If it's a laptop, 
 ![armaOS-Startup-Procedure](https://user-images.githubusercontent.com/50139270/203300052-ce4c09be-f1f3-42a4-b428-705e0e10541d.png)
 
 # Terminal
-You can access every computer by using the terminal. This is a basic text-based command interface. Type `help` to get a list of availble commands. Type `man <command>` to get a basic description of the command. You can't quit the terminal by hitting ESC key. Instead use the exit button in the lower right corner. 
+You can access every computer by using the terminal. This is a basic text-based command interface. Type `help` to get a list of availble commands. Type `man <command>` to get a basic description of the individual command. You can't quit the terminal by hitting ESC key. Instead use the exit button in the lower right corner. 
 
 Beside this button is a button to toggle through the available keyboard layouts. Due to technical reasons the set keyboard layout is not synced to your real world keyboard layout. You can set your default keyboard layout in the user related CBA settings for Advanced Equipment 3.
 
-The terminal title bar shows basic informations about the used armaOS version and the battery state. If you want to shutdown the computer or activate the standby function, use the corresponding terminal commands `shutdown` and `standby`.
+The terminal title bar shows the battery state. If you want to shutdown the computer or activate the standby function, use the corresponding terminal commands `shutdown` and `standby`. Or you could leave the UI by hitting the exit button and use the ACE3 "turn off" or "standby" interaction options.
 
 You can access the recently used commands with the up and down arrow keys or by typing the `history` command.
 

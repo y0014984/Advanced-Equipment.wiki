@@ -78,14 +78,16 @@ Permissions for default filesystem objects are set on startup. You can define pe
 # Filesystem
 Every computer starts with a basic filesystem, that means some folders in the root directory. See the list below. Every additional file that the mission creator or the player wants to have on the computer has to be put on the computer by using the add file Eden Editor Module or by creating the file live while in game.
 
-| folder/directory | permissions | usage |
+| directory | permissions | usage |
 | --- | --- | --- |
-| /bin/ | root and users | comtains user commands |
-| /sbin/ | root | comtains essential system commands |
-| /home/ | root (users in subfolders) | contains subfolders for avery local user |
-| /root/ | root | home directory of the root user |
-| /mnt/ | root and users | contains mountpoints for external filesystems |
-| /tmp/ | root and users | comtains temporary files, that are deleted upon reboot |
+| /bin/ | `drwxr-x root` | contains user commands |
+| /home/ | `drwxr-x root` | contains subfolders for every local user |
+| /mnt/ | `drwxr-x root` | contains mountpoints for external filesystems |
+| /root/ | `drwx--- root` | home directory of the root user |
+| /sbin/ | `drwxr-x root` | contains essential system commands |
+| /sys/ | `drwxr-x root` | system files |
+| /tmp/ | `drwxrwx root` | contains temporary files |
+| /var/ | `drwxr-x root` | contains logfiles and other stuff |
 
 Perhaps there will other kinds of filesystems like on usb sticks. They wont have the default folders but you will still be able to create, delete, rename oder move files and folders. 
 

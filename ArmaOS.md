@@ -37,7 +37,7 @@ ArmaOS supports a variety of commands. Some of them are very familiar to linux u
 | find | implemented | `find <name>` | find a file/directory by name |
 | help | implemented | `help` | prints a list of available commands |
 | history | implemented | `history` | prints latest used command lines |
-| ipconfig (will berenamed to ipconfig) | implemented | `ipconfig` | prints current ip adresses of the computer |
+| ipconfig (will be renamed to ipconfig) | implemented | `ipconfig` | prints current ip adresses of the computer |
 | ls | implemented | `ls [-l]` or `ls [-l] <directory>` | lists contents of directories |
 | man | implemented | `man <command>` | prints informations about given command |
 | mkdir | implemented | `mkdir <directory>` | creates a directory |

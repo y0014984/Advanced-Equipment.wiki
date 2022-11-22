@@ -19,6 +19,9 @@ To get access to a computer, you need to login with a username and password, eit
 
 ![armaOS-AddUserModule](https://user-images.githubusercontent.com/50139270/203305074-34ca6e70-fb5a-4b7c-9b53-791d9ddfe910.png)
 
+## root User
+Every armaOS has a `root` user but by default you can't login as `root`. But you can assign a Add User Module containing the `root` User and Password. The `root` User doesn't need any permissions. `root` can read and write every file and directory. 
+
 While logged into the computer, you can logout every time by typing the `exit` command. This brings you back to the login and you could log in as another user.
 
 # Commands
@@ -58,7 +61,18 @@ ArmaOS supports a variety of commands. Some of them are very familiar to linux u
 ![ArmaOS Terminal commands](https://raw.githubusercontent.com/y0014984/Advanced-Equipment/master/wiki/20220121180929_1.jpg)
 
 # Permissions
-The file location in the base filesystem decides about the permissions to access an individual file oder folder. See the filesystem list for further informations. The exact implementation isn't decided yet. Perhaps there will be detailed file permissions.
+Every directory and file has a owner and permissions for executing, reading and writing a file, respectively enter a folder, read and write it's sub-elements. These permissions are defined for the owner and for every other user. Examples:
+
+| permissions | type | owner | permissions owner | permissions other |
+| drwxrwx root | directory | root | read, write, enter | read, write, enter |
+| -rwx--- admin | file | admin | read, write, execute | no permissions |
+| -rw-r-- guest | file | guest | read, write | read |
+| dr-xr-x stavros | directory | stavros | read, enter | read, enter |
+| ------- phantom | file | phantom | no permissions | no permissions |
+
+Keep in mind, there is a `root` user, that doesn't neet any permissions.
+
+Permissions for default filesystem objects are set on startup. You can define permissions for your custom files and folders in the Add File and Add Directory Modules, see below.
 
 # Filesystem
 Every computer starts with a basic filesystem, that means some folders in the root directory. See the list below. Every additional file that the mission creator or the player wants to have on the computer has to be put on the computer by using the add file Eden Editor Module or by creating the file live while in game.

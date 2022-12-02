@@ -55,6 +55,7 @@ crack -a <ALGORITHM> -m <MODE> <MESSAGE>
 Here's an example with the `statistics` mode. Keep in mind, this mode doesn't need a given algorithm. This mode is universal, but you need to interpret the result.
 
 Original Message: THIS IS MY SECRET MESSAGE
+
 Encoded Message: WKLV LV PB VHFUHW PHVVDJH
 
 ```

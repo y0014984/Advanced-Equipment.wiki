@@ -26,6 +26,7 @@ The caesar algorithm is very old and very simple. You shift every character by t
 Because you can only use upper case latin alphabet you need to somehow adjust your messages according to that. This algorithm is meant to be easy crackable. You can do that in mind because of it's low complexity or with the `crack` command. 
 Keep in mind, all characters of the message to be encoded will be changed to upper case latin alphabet or a blank space. Also keep in mind that there are only 26 passible keys because that's the length of the alphabet. You can use higher numbers but the result will match a lower number.
 
+## Example
 Here's an example. Message to encode: HELLO WORLD
 
 ```
@@ -52,6 +53,7 @@ crack -a <ALGORITHM> -m <MODE> <MESSAGE>
 | -m <MODE> | yes | select from available options | `bruteforce` and `statistics` |
 | <MESSAGE> | yes | custom string | --- |
 
+## Example
 Here's an example with the `statistics` mode. Keep in mind, this mode doesn't need a given algorithm. This mode is universal, but you need to interpret the result.
 
 Original Message: THIS IS MY SECRET MESSAGE

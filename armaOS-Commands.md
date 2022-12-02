@@ -16,10 +16,10 @@ crypto -a <ALGORITHM> -m <MODE> -k <KEY> <MESSAGE>
 
 | option | mandatory | option type | available options |
 | --- | --- | --- | --- |
-| -a <ALGORITHM> | yes | select from available options | `caesar` |
-| -m <MODE> | yes | select from available options | `encrypt` and `decrypt` |
-| -k <KEY> | yes | custom string, see algorithms for details | --- |
-| <MESSAGE> | yes | custom string | --- |
+| `-a <ALGORITHM>` | yes | select from available options | `caesar` |
+| `-m <MODE>` | yes | select from available options | `encrypt` and `decrypt` |
+| `-k <KEY>` | yes | custom string, see algorithms for details | --- |
+| `<MESSAGE>` | yes | custom string | --- |
 
 ## Caesar algorithm
 The caesar algorithm is very old and very simple. You shift every character by the key number to the right. For example: If the key is `3` and you want to encode a `B` you will get an `E` because this is the character 3 digits to the right in the latin alphabet.

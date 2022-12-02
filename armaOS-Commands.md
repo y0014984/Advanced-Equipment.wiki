@@ -12,9 +12,9 @@ There is a very good [website](http://www.crypto-it.net/eng/simple/index.html) e
 crypto -a <ALGORITHM> -m <MODE> -k <KEY> <MESSAGE>
 ```
 
-## Option details
+## Parameter details
 
-| option | mandatory | option type | available options |
+| parameter | mandatory | option type | available options |
 | --- | --- | --- | --- |
 | `-a <ALGORITHM>` | yes | select from available options | `caesar` |
 | `-m <MODE>` | yes | select from available options | `encrypt` and `decrypt` |
@@ -45,9 +45,9 @@ The `crack` command is meant to be used in conjuction with the `crypto` command.
 crack -a <ALGORITHM> -m <MODE> <MESSAGE>
 ```
 
-## Option details
+## Parameter details
 
-| option | mandatory | option type | available options |
+| parameter | mandatory | option type | available options |
 | --- | --- | --- | --- |
 | `-a <ALGORITHM>` | only, if using `bruteforce` | select from available options | `caesar` |
 | `-m <MODE>` | yes | select from available options | `bruteforce` and `statistics` |

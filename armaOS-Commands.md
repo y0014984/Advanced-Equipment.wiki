@@ -49,9 +49,9 @@ crack -a <ALGORITHM> -m <MODE> <MESSAGE>
 
 | option | mandatory | option type | available options |
 | --- | --- | --- | --- |
-| -a <ALGORITHM> | only, if using `bruteforce` | select from available options | `caesar` |
-| -m <MODE> | yes | select from available options | `bruteforce` and `statistics` |
-| <MESSAGE> | yes | custom string | --- |
+| `-a <ALGORITHM>` | only, if using `bruteforce` | select from available options | `caesar` |
+| `-m <MODE>` | yes | select from available options | `bruteforce` and `statistics` |
+| `<MESSAGE>` | yes | custom string | --- |
 
 ## Example statistics mode
 Here's an example with the `statistics` mode. Keep in mind, this mode doesn't need a given algorithm. This mode is universal, but you need to interpret the result.

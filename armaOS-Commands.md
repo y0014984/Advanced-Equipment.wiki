@@ -53,7 +53,7 @@ crack -a <ALGORITHM> -m <MODE> <MESSAGE>
 | -m <MODE> | yes | select from available options | `bruteforce` and `statistics` |
 | <MESSAGE> | yes | custom string | --- |
 
-## Example
+## Example statistics mode
 Here's an example with the `statistics` mode. Keep in mind, this mode doesn't need a given algorithm. This mode is universal, but you need to interpret the result.
 
 Original Message: THIS IS MY SECRET MESSAGE
@@ -78,3 +78,42 @@ FTUE UE YK EQODQF YQEEMSQ
 admin@armaOS:/> crypto -a caesar -m decode -k 3 WKLV LV PB VHFUHW PHVVDJH
 THIS IS MY SECRET MESSAGE
 ```
+
+## Example bruteforce mode
+Here's an example with the `bruteforce` mode. You need to add the `-a <ALGORITHM>` parameter because the possible key values depend on the chosen algorithm.
+
+Original Message: THIS IS MY SECRET MESSAGE
+
+Encoded Message: WKLV LV PB VHFUHW PHVVDJH
+
+```
+admin@armaOS:/> crack -m bruteforce -a caesar WKLV LV PB VHFUHW PHVVDJH
+Test 1: VJKU KU OA UGETGV OGUUCIG
+Test 2: UIJT JT NZ TFDSFU NFTTBHF
+Test 3: THIS IS MY SECRET MESSAGE
+Test 4: SGHR HR LX RDBQDS LDRRZFD
+Test 5: RFGQ GQ KW QCAPCR KCQQYEC
+Test 6: QEFP FP JV PBZOBQ JBPPXDB
+Test 7: PDEO EO IU OAYNAP IAOOWCA
+Test 8: OCDN DN HT NZXMZO HZNNVBZ
+Test 9: NBCM CM GS MYWLYN GYMMUAY
+Test 10: MABL BL FR LXVKXM FXLLTZX
+Test 11: LZAK AK EQ KWUJWL EWKKSYW
+Test 12: KYZJ ZJ DP JVTIVK DVJJRXV
+Test 13: JXYI YI CO IUSHUJ CUIIQWU
+Test 14: IWXH XH BN HTRGTI BTHHPVT
+Test 15: HVWG WG AM GSQFSH ASGGOUS
+Test 16: GUVF VF ZL FRPERG ZRFFNTR
+Test 17: FTUE UE YK EQODQF YQEEMSQ
+Test 18: ESTD TD XJ DPNCPE XPDDLRP
+Test 19: DRSC SC WI COMBOD WOCCKQO
+Test 20: CQRB RB VH BNLANC VNBBJPN
+Test 21: BPQA QA UG AMKZMB UMAAIOM
+Test 22: AOPZ PZ TF ZLJYLA TLZZHNL
+Test 23: ZNOY OY SE YKIXKZ SKYYGMK
+Test 24: YMNX NX RD XJHWJY RJXXFLJ
+Test 25: XLMW MW QC WIGVIX QIWWEKI
+Test 26: WKLV LV PB VHFUHW PHVVDJH
+```
+
+Check the lines one by one. You will recognize immediately the correct decoded message. So we found the correct message in Test 3. That means that the correct key is 3.

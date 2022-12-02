@@ -36,5 +36,42 @@ HELLO WORLD
 ```
 
 # crack
-The `crack` command is meant to be used in conjuction with the `crypto` command.
-`crack` is no real world linux command. It's meant to create gameplay options.
+The `crack` command is meant to be used in conjuction with the `crypto` command. The `crack` command currently implements two methods, that allow you to crack the `caesar` algorithm. With a `bruteforce` attack the `crack` command prints all possible key variants und you need to find the correct one by looking over it. This is quite easy because there are only 26 options. The second method is a `statistics` analysis. Because some characters are more common then others. The most common character for example in german is the `E` so it's very likely that the most frequent character in the encoded message corresponds to an `E`. From there it's quite easy to decrypt.`crack` is no real world linux command. It's meant to create gameplay options.
+
+## Command syntax
+
+```
+crack -a <ALGORITHM> -m <MODE> <MESSAGE>
+```
+
+## Option details
+
+| option | mandatory | option type | available options |
+| --- | --- | --- | --- |
+| -a <ALGORITHM> | only, if using `bruteforce` | select from available options | `caesar` |
+| -m <MODE> | yes | select from available options | `bruteforce` and `statistics` |
+| <MESSAGE> | yes | custom string | --- |
+
+Here's an example with the `statistics` mode. Keep in mind, this mode doesn't need a given algorithm. This mode is universal, but you need to interpret the result.
+
+Original Message: THIS IS MY SECRET MESSAGE
+Encoded Message: WKLV LV PB VHFUHW PHVVDJH
+
+```
+admin@armaOS:/> crack -m statistics WKLV LV PB VHFUHW PHVVDJH
+Character 'B' found 1 times (Possible key, if this is an 'E': 23)
+Character 'D' found 1 times (Possible key, if this is an 'E': 25)
+Character 'F' found 1 times (Possible key, if this is an 'E': 1)
+Character 'H' found 4 times (Possible key, if this is an 'E': 3)
+Character 'J' found 1 times (Possible key, if this is an 'E': 5)
+Character 'K' found 1 times (Possible key, if this is an 'E': 6)
+Character 'L' found 2 times (Possible key, if this is an 'E': 7)
+Character 'P' found 2 times (Possible key, if this is an 'E': 11)
+Character 'U' found 1 times (Possible key, if this is an 'E': 16)
+Character 'V' found 5 times (Possible key, if this is an 'E': 17)
+Character 'W' found 2 times (Possible key, if this is an 'E': 18)
+admin@armaOS:/> crypto -a caesar -m decode -k 17 WKLV LV PB VHFUHW PHVVDJH
+FTUE UE YK EQODQF YQEEMSQ
+admin@armaOS:/> crypto -a caesar -m decode -k 3 WKLV LV PB VHFUHW PHVVDJH
+THIS IS MY SECRET MESSAGE
+```

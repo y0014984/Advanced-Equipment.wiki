@@ -21,7 +21,7 @@ crypto -a <ALGORITHM> -m <MODE> -k <KEY> <MESSAGE>
 | -k <KEY> | yes | custom string, see algorithms for details | --- |
 | <MESSAGE> | yes | custom string | --- |
 
-## caesar algorithm
+## Caesar algorithm
 The caesar algorithm is very old and very simple. You shift every character by the key number to the right. For example: If the key is `3` and you want to encode a `B` you will get an `E` because this is the character 3 digits to the right in the latin alphabet.
 Because you can only use upper case latin alphabet you need to somehow adjust your messages according to that. This algorithm is meant to be easy crackable. You can do that in mind because of it's low complexity or with the `crack` command. 
 Keep in mind, all characters of the message to be encoded will be changed to upper case latin alphabet or a blank space. Also keep in mind that there are only 26 passible keys because that's the length of the alphabet. You can use higher numbers but the result will match a lower number.

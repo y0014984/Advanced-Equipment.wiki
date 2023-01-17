@@ -63,6 +63,7 @@ private _commandOpts =
    ["_inFolder", "s", "source", "folderExist", "", true, "sets the source folder"],
    ["_outFolder", "d", "destination", "folderNonExist", "", true, "sets the destination folder"]
 ];
+```
 
 ## Defining Syntax
 Next you need to define the syntax. The syntax is currently not checked but used to display the allowed syntax variants when using the `-h/--help` option. Syntax is also defined in an array containing syntax variants. Each syntax variants contains the following elements:

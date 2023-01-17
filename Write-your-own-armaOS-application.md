@@ -46,21 +46,21 @@ First of all you need to define an settings array for the allowed options, See e
 ### Example
 ```sqf
 private _commandOpts =
-	[
-		["_longOutput", 	"l", 	"long", 			"bool", 			false, 			false, 	"prints long output format, containing permissions and owner"],
-		["_humanReadable",	"h", 	"human-readable", 	"bool", 			false, 			false, 	"converts bytes into kbytes, Mbytes and so on"],
-		["_width", 			"w", 	"width", 			"number", 			5, 				false, 	"sets the width of ..."],
-		["_comment", 		"c", 	"comment", 			"string", 			"", 			false, 	"prints things you want to say"],
-		["_mode", 			"m", 	"mode", 			"stringSelect", 	"", 			true, 	"sets the mode", 												["encode", "decode"]],
-		["_algorithm", 		"a", 	"algorithm", 		"stringSelect", 	"", 			true, 	"sets the algorithm", 											["caesar"]],
-		["_delay", 			"", 	"delay", 			"numberSelect", 	"1", 			false, 	"sets the delay in seconds", 									[1, 3, 5]],
-		["_experimental1", 	"x", 	"", 				"bool", 			false, 			false, 	"example for an option with only short version"],
-		["_experimental2", 	"", 	"exp", 				"bool", 			false, 			false, 	"example for an option with only long version"],
-		["_file1",	 		"", 	"file1",			"file",				"/var/obj1", 	false, 	"sets a file"],
-		["_folder1",	 	"", 	"folder1",			"folder",			"/var/",		false, 	"sets a folder"],
-		["_inFile", 		"i", 	"input", 			"fileExist",		"", 			true, 	"sets the input file"],
-		["_outFile", 		"o", 	"output", 			"fileNonExist",		"", 			true, 	"sets the output file"],
-		["_inFolder", 		"s", 	"source", 			"folderExist",		"", 			true, 	"sets the source folder"],
-		["_outFolder", 		"d", 	"destination",		"folderNonExist",	"", 			true, 	"sets the destination folder"]
-	];
+[
+   ["_longOutput", "l", "long", "bool", false, false, "prints long output format, containing permissions and owner"],
+   ["_humanReadable", "h", "human-readable", "bool", false, false, "converts bytes into kbytes, Mbytes and so on"],
+   ["_width", "w", "width", "number", 5, false, "sets the width of ..."],
+   ["_comment", "c", "comment", "string", "", false, "prints things you want to say"],
+   ["_mode", "m", "mode", "stringSelect", "", true, "sets the mode", ["encode", "decode"]],
+   ["_algorithm", "a", "algorithm", "stringSelect", "", true, "sets the algorithm", ["caesar"]],
+   ["_delay", "", "delay", "numberSelect", "1", false, "sets the delay in seconds", [1, 3, 5]],
+   ["_experimental1", "x", "", "bool", false, false, "example for an option with only short version"],
+   ["_experimental2", "", "exp", "bool", false, false, "example for an option with only long version"],
+   ["_file1", "", "file1", "file", "/var/obj1", false, "sets a file"],
+   ["_folder1", "", "folder1", "folder", "/var/", false, "sets a folder"],
+   ["_inFile", "i", "input", "fileExist", "", true, "sets the input file"],
+   ["_outFile", "o", "output", "fileNonExist", "", true, "sets the output file"],
+   ["_inFolder", "s", "source", "folderExist", "", true, "sets the source folder"],
+   ["_outFolder", "d", "destination", "folderNonExist", "", true, "sets the destination folder"]
+];
 ```

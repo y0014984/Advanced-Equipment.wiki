@@ -31,17 +31,19 @@ First of all you need to define an settings array for the allowed options, See e
 7: allowed values (optional) : This field is mandatory, if you use one of the 'select'-types like `"stringSelect"` or `"numberSelect"`
 
 ### Types
-* "bool"
-* "string"
-* "number"
-* "stringSelect"
-* "numberSelect"
-* "file"
-* "folder"
-* "fileExist"
-* "fileNonExist"
-* "folderExist"
-* "folderNonExist"
+| opt/arg type | description |
+| --- | --- |
+| bool | if set then it's `true` else it's `false` |
+| string | everything after the `=` sign as string |
+|number | everything after the `=` converted to a number with `parseNumber` |
+| stringSelect | like "string" but needs to be out of predefined list, see index 7 of opt/arg config |
+| numberSelect | like "number" but needs to be out of predefined list, see index 7 of opt/arg config |
+| file | like "string", only for organizational purposes |
+| folder | like "string", only for organizational purposes |
+| fileExist | like "string", but also checked if this file exists (no check if it's file or folder) |
+| fileNonExist | like "string", but also checked if this file does not exists (no check if it's file or folder) |
+| folderExist | like "string", but also checked if this folder exists (no check if it's file or folder) | 
+| folderNonExist | like "string", but also checked if this folder exists (no check if it's file or folder) |
 
 ### Example
 ```sqf

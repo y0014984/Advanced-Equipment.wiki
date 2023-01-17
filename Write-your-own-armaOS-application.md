@@ -63,4 +63,37 @@ private _commandOpts =
    ["_inFolder", "s", "source", "folderExist", "", true, "sets the source folder"],
    ["_outFolder", "d", "destination", "folderNonExist", "", true, "sets the destination folder"]
 ];
+
+## Defining Syntax
+Next you need to define the syntax. The syntax is currently not checked but used to display the allowed syntax variants when using the `-h/--help` option. Syntax is also defined in an array containing syntax variants. Each syntax variants contains the following elements:
+1: "command" (mandatory) : the command itself; simply use the settings from the example; there is no need to modify that
+2: "options" (optional) : if set, the syntax shows that there are options available to use
+3: "anything" (optional) : if set, this syntax element stands for something else, that is needed, like a string, filepath, ip address etc. You can have multiple of these
+
+The second element is only a string that is used to build up the syntax.
+If you set the "required" flag to false, the element is eclosed in brackets `[]` to indicate, that it is optional.
+If you set the "unlimited" flag to true, three dots `...` will be appended to the element, to indicate, that you can use multiple of these elements in your command
+
+### Example
+```sqf
+```
+private _commandSyntax =
+[
+   [
+      ["command", "test", true, false],
+      ["options", "OPTION", false, false],
+      ["path", "PATH", true, false]	
+   ],
+   [
+      ["command", "test", true, false],
+      ["options", "OPTION", false, false],
+      ["path", "PATH1", true, false],
+      ["path", "PATH2", true, false]
+   ],
+   [
+      ["command", "test", true, false],
+      ["options", "OPTION", false, false],
+      ["path", "PATH", true, true]
+   ]
+];
 ```

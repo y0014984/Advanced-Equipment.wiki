@@ -97,3 +97,23 @@ private _commandSyntax =
    ]
 ];
 ```
+
+## Parsing options and arguments
+Now you only need to combine the command name with the two settings arrays and give these settings to the `getOpts` function, see example. By processing the results directly via the `params` command, all needed private variables are initialized. 
+Also there are two additional variables called `_ae3OptsSuccess` and `_ae3OptsThings`. `_ae3OptsSuccess` is true if everything went well while parsing the options and arguments. It becomes false if, for example, a required option is missing.
+`_ae3OptsThings` is an array of all elements after the options block. This is what you need to process yourself. 
+
+### Example
+```sqf
+private _commandSettings = [_commandName, _commandOpts, _commandSyntax];
+
+[] params ([_computer, _options, _commandSettings] call AE3_armaos_fnc_shell_getOpts);
+
+if (_ae3OptsSuccess) then
+{
+   {
+      private _somethingString = format ["Something %1: %2", _forEachIndex, _x];
+      [_computer, _somethingString] call AE3_armaos_fnc_shell_stdout;
+   } forEach _ae3OptsThings;
+};
+```

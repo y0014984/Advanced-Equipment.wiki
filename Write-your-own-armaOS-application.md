@@ -76,7 +76,6 @@ If you set the "unlimited" flag to true, three dots `...` will be appended to th
 
 ### Example
 ```sqf
-```
 private _commandSyntax =
 [
    [

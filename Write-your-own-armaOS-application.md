@@ -21,14 +21,17 @@ Using of the armaOS options and arguments parser, called getOpts, it completely 
 
 ## Defining options
 First of all you need to define an settings array for the allowed options, See example. Each inner array defines one option.
-0. var name : This string is later used to create the private variable that you want your option to be stored in
-1. short form : This is the short form of the option, for example `"l"` Do not add `-`. If your command has no short form, use `""`
-2. long form : This is the long form of the option, for example `"long"` Do not add `--`. If your command has no long form, use `""`
-3. type : can be one of the following: `"bool"`, `"string"`, `"number"`, `"stringSelect"`, `"numberSelect"`, `"file"`, `"folder"`, `"fileExist"`, `"fileNonExist"`, `"folderExist"`, `"folderNonExist"`
-4. default : This is the default value for your option; should be set if you set 'required' to `false`
-5. required : Can be `true` or `false`; if your option is not reqired, you should set a 'default' value
-6: help : This string is used to populate the automatic `-h/--help` option to very command
-7: allowed values (optional) : This field is mandatory, if you use one of the 'select'-types like `"stringSelect"` or `"numberSelect"`
+
+| index | config value | description | required |
+| --- | --- | --- | --- |
+| 0 | var name | this is the name of the returned variable that stores the value, should start with `_` for private variables | yes |
+| 1 | short | the short option, like `l`, only single characters are allowed; can be set to `""` if only long option is used; don't put `-` at the beginning | yes |
+| 2 | long | the long option, like `long`, only multiple characters are allowed; can be set to `""` if only short option is used; don't put `--` at the beginning | yes |
+| 3 | type | see list below | yes |
+| 4 | default | should be set to something, if the opt/arg is not required, so it can be initialized with default value; otherwise set to `""` |
+| 5 | required | `true` or `false` | yes |
+| 6 | help | a string describing the opt/arg; used for help | yes |
+| 7 | allowed values | mandatory only if a select-type is used, like stringSelect or numberSelect | no |
 
 ### Types
 | opt/arg type | description |

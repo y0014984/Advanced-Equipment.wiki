@@ -16,5 +16,51 @@ In Arma you can execute the file like in this screenshot.
 
 ![armaOS stdin and stdout example](https://raw.githubusercontent.com/y0014984/Advanced-Equipment/master/wiki/20221018145217_1.jpg)
 
-# Adding a parser of options and arguments
+# Adding a parser of options and arguments (getOpts)
+Using of the armaOS options and arguments parser, called getOpts, it completely optional. You can always parse the options and arguments by yourself. The `_options` of your command function is an array of strings containing all options and arguments and anything else. It is created via `_commandString splitString " "`. The first element is always the command name itself and is stored in `_commandName`. The rest is stored in the `_options` array of strings.
 
+## Defining options
+First of all you need to define an settings array for the allowed options, See example. Each inner array defines one option.
+0. var name : This string is later used to create the private variable that you want your option to be stored in
+1. short form : This is the short form of the option, for example `"l"` Do not add `-`. If your command has no short form, use `""`
+2. long form : This is the long form of the option, for example `"long"` Do not add `--`. If your command has no long form, use `""`
+3. type : can be one of the following: `"bool"`, `"string"`, `"number"`, `"stringSelect"`, `"numberSelect"`, `"file"`, `"folder"`, `"fileExist"`, `"fileNonExist"`, `"folderExist"`, `"folderNonExist"`
+4. default : This is the default value for your option; should be set if you set 'required' to `false`
+5. required : Can be `true` or `false`; if your option is not reqired, you should set a 'default' value
+6: help : This string is used to populate the automatic `-h/--help` option to very command
+7: allowed values (optional) : This field is mandatory, if you use one of the 'select'-types like `"stringSelect"` or `"numberSelect"`
+
+### Types
+* "bool"
+* "string"
+* "number"
+* "stringSelect"
+* "numberSelect"
+* "file"
+* "folder"
+* "fileExist"
+* "fileNonExist"
+* "folderExist"
+* "folderNonExist"
+
+### Example
+```sqf
+private _commandOpts =
+	[
+		["_longOutput", 	"l", 	"long", 			"bool", 			false, 			false, 	"prints long output format, containing permissions and owner"],
+		["_humanReadable",	"h", 	"human-readable", 	"bool", 			false, 			false, 	"converts bytes into kbytes, Mbytes and so on"],
+		["_width", 			"w", 	"width", 			"number", 			5, 				false, 	"sets the width of ..."],
+		["_comment", 		"c", 	"comment", 			"string", 			"", 			false, 	"prints things you want to say"],
+		["_mode", 			"m", 	"mode", 			"stringSelect", 	"", 			true, 	"sets the mode", 												["encode", "decode"]],
+		["_algorithm", 		"a", 	"algorithm", 		"stringSelect", 	"", 			true, 	"sets the algorithm", 											["caesar"]],
+		["_delay", 			"", 	"delay", 			"numberSelect", 	"1", 			false, 	"sets the delay in seconds", 									[1, 3, 5]],
+		["_experimental1", 	"x", 	"", 				"bool", 			false, 			false, 	"example for an option with only short version"],
+		["_experimental2", 	"", 	"exp", 				"bool", 			false, 			false, 	"example for an option with only long version"],
+		["_file1",	 		"", 	"file1",			"file",				"/var/obj1", 	false, 	"sets a file"],
+		["_folder1",	 	"", 	"folder1",			"folder",			"/var/",		false, 	"sets a folder"],
+		["_inFile", 		"i", 	"input", 			"fileExist",		"", 			true, 	"sets the input file"],
+		["_outFile", 		"o", 	"output", 			"fileNonExist",		"", 			true, 	"sets the output file"],
+		["_inFolder", 		"s", 	"source", 			"folderExist",		"", 			true, 	"sets the source folder"],
+		["_outFolder", 		"d", 	"destination",		"folderNonExist",	"", 			true, 	"sets the destination folder"]
+	];
+```

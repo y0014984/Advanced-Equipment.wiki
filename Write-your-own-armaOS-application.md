@@ -71,18 +71,16 @@ private _commandOpts =
 ```
 
 ## Defining Syntax
-Next you need to define the syntax. The syntax is currently not checked but used to display the allowed syntax variants when using the `-h/--help` option. Syntax is also defined in an array containing syntax variants. Each syntax variants contains the following elements:
+Next you need to define the syntax. The syntax is checked and used to display the allowed syntax variants when using the `-h/--help` option. Syntax is also defined in an array containing syntax variants. Each syntax variant contains the following elements:
 
 1. "command" (mandatory) : the command itself; simply use the settings from the example; there is no need to modify that
 2. "options" (optional) : if set, the syntax shows that there are options available to use
 3. "anything" (optional) : if set, this syntax element stands for something else, that is needed, like a string, filepath, ip address etc. You can have multiple of these
 
-The second element is only a string that is used to build up the syntax.
-
 The third element is the "required" flag:
-If you set the "required" flag to false, the element is eclosed in brackets `[]` to indicate, that it is optional.
+If you set the "required" flag to false, the element is eclosed in brackets `[]` to indicate, that it is optional. If set to true, the syntax check expects to find 1 element.
 The fourth element is the "unlimited" flag:
-If you set the "unlimited" flag to true, three dots `...` will be appended to the element, to indicate, that you can use multiple of these elements in your command
+If you set the "unlimited" flag to true, three dots `...` will be appended to the element, to indicate, that you can use multiple of these elements in your command. If set to true, the syntax check expects to find 0 or more elements. If "required" is set to true, the syntax check expects 1 or more elements.
 
 ### Example
 ```sqf

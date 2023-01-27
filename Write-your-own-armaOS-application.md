@@ -78,7 +78,10 @@ Next you need to define the syntax. The syntax is currently not checked but used
 3. "anything" (optional) : if set, this syntax element stands for something else, that is needed, like a string, filepath, ip address etc. You can have multiple of these
 
 The second element is only a string that is used to build up the syntax.
+
+The third element is the "required" flag:
 If you set the "required" flag to false, the element is eclosed in brackets `[]` to indicate, that it is optional.
+The fourth element is the "unlimited" flag:
 If you set the "unlimited" flag to true, three dots `...` will be appended to the element, to indicate, that you can use multiple of these elements in your command
 
 ### Example

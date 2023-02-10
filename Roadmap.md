@@ -1,5 +1,5 @@
 # Next Priority Features
-* add Zeus support
+* add Zeus and Arsenal support
 * allow putting laptop into backpack
 * set open/close state of assets in eden editor
 * add CAPSLOCK support

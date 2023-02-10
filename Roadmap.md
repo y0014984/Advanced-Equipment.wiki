@@ -28,7 +28,7 @@ Attention: This plan is quite old and it changes very often what's the next thin
 | Write file contents (editor or echo >/>>) | ☐ open |
 | Rename/Move/Delete files (mv/rm) | ☑ done |
 | Login to remote computer (ssh) | ☐ open |
-| STRG+C to cancel current input | ☐ open |
+| STRG+C to cancel current input | ☑ done |
 | user/computer in prompt: user@device:@/users/user> | ☑ done |
 | every user has it's own home directory | ☑ done |
 | basic permission management | ☑ done |
@@ -97,15 +97,15 @@ Attention: This plan is quite old and it changes very often what's the next thin
 | switch user (chuser) | planned |
 | file encryption/decrpytion | ☑ done |
 | terminal: tab completion | planned |
-| toggle button: different terminal styles (font, color background, color font, cursor type) | planned |
-| Keyboard Layouts (all european) | planned |
+| toggle button: different terminal styles (font, color background, color font, cursor type) | ☑ done |
+| Keyboard Layouts (all european) | ☑ partial |
 | custom font to create a cursor block | planned |
 | enhanced permission management | ☑ done |
 | chat function | planned |
 | show images/pictures in files | planned |
-| file transfer function (eg. to usb-stick oder another computer) | planned |
+| file transfer function (eg. to usb-stick or another computer) | ☑ done |
 | portscanner command | planned |
-| hacking command and mini games | planned |
+| hacking command and mini games | ☑ done |
 | keylogger command or device | planned |
 | ps command to analyse processes | planned |
 

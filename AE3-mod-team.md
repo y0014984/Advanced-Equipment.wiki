@@ -9,3 +9,4 @@
 * Bilibagga (Russian)
 * [PowerBOXx](https://github.com/PowerBOXx) (Simplified Chinese)
 * alexisdu7589 (French)
+* Seraf (Italian)

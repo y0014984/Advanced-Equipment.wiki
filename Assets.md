@@ -13,6 +13,11 @@
 | ![AE3-Wiki-Asset-Images-Flexible-Solar-Panel](https://user-images.githubusercontent.com/50139270/221177555-a587480c-30ee-4b6c-b607-f57eabcd1130.png) | **Flexible Solar Panel** (Land_PortableSolarPanel_01_olive_F_AE3, Land_PortableSolarPanel_01_sand_F_AE3) | 150 W | none | dragable & loadable (size 1) |
 | ![AE3-Wiki-Asset-Images-Rugged-Solar-Panel](https://user-images.githubusercontent.com/50139270/221178300-7d0bbe39-e5d4-49b7-8ab8-ef2a630ecbb2.png) | **Rugged Solar Panel** (Land_SolarPanel_04_olive_F_AE3, Land_SolarPanel_04_black_F_AE3, Land_SolarPanel_04_sand_F_AE3) | 200 W (2x 100 W) | 400 Wh | dragable & loadable (size 2) & 2 adjustable solar panels |
 
+# Batteries
+| image | name (class name) | power output | battery capacity | Interaction |
+| --- | --- | --- | --- | --- |
+| ![AE3-Wiki-Asset-Images-Rugged-Battery-Pack](https://user-images.githubusercontent.com/50139270/221179061-8b6bd6af-8ef5-4a55-bdd0-e3873a021c3d.png) | **Rugged Battery Pack** (Land_BatteryPack_01_open_olive_F_AE3, Land_BatteryPack_01_open_black_F_AE3, Land_BatteryPack_01_open_sand_F_AE3) | unlimited | 600 Wh (6x 100Wh) | carryable & loadable (size 1) |
+
 # Lamps
 | image | name (class name) | power consumption | Interaction |
 | --- | --- | --- | --- |

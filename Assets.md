@@ -19,6 +19,6 @@
 # Computers
 | image | name (class name) | power consumption (standby) | battery capacity | Ports | Interaction |
 | --- | --- | --- | --- | --- | --- |
-| | **Rugged Laptop** (Land_Laptop_03_black_F_AE3, Land_Laptop_03_olive_F_AE3, Land_Laptop_03_sand_F_AE3) | 10 W (0.1 W) | 100 Wh | 2x USB | carryable & loadable (size 1) & open/close |
+| | **Rugged Laptop** (Land_Laptop_03_black_F_AE3, Land_Laptop_03_olive_F_AE3, Land_Laptop_03_sand_F_AE3) | 10 W (0.1 W) | 100 Wh | 2x USB | carryable & loadable (size 1) & open/close & armaOS |
 
 

@@ -7,6 +7,12 @@
 | ![AE3-Wiki-Asset-Images-Diesel-Ground-Power-Unit](https://user-images.githubusercontent.com/50139270/221139368-6bbd0a4e-14a0-4f8f-86c6-913654e1391c.png) | **Diesel Ground Power Unit** (Land_DieselGroundPowerUnit_01_F_AE3) | 300 l (30 l) | 100 kW | none |
 | ![AE3-Wiki-Asset-Images-Power-Generator](https://user-images.githubusercontent.com/50139270/221139196-4a460f04-7997-4963-8df4-c2ecb8199cdb.png) | **Power Generator** (Land_PowerGenerator_F_AE3) | 300 l (30 l) | 100 kW | none |
 
+# Solar Panels
+| image | name (class name) | power output | battery capacity | Interaction |
+| --- | --- | --- | --- | --- |
+| ![AE3-Wiki-Asset-Images-Flexible-Solar-Panel](https://user-images.githubusercontent.com/50139270/221177555-a587480c-30ee-4b6c-b607-f57eabcd1130.png) | **Flexible Solar Panel** (Land_PortableSolarPanel_01_olive_F_AE3, Land_PortableSolarPanel_01_sand_F_AE3) | 150 W | none | dragable & loadable (size 1) |
+| ![AE3-Wiki-Asset-Images-Rugged-Solar-Panel](https://user-images.githubusercontent.com/50139270/221178300-7d0bbe39-e5d4-49b7-8ab8-ef2a630ecbb2.png) | **Rugged Solar Panel** (Land_SolarPanel_04_olive_F_AE3, Land_SolarPanel_04_black_F_AE3, Land_SolarPanel_04_sand_F_AE3) | 200 W (2x 100 W) | 400 Wh | dragable & loadable (size 2) & 2 adjustable solar panels |
+
 # Lamps
 | image | name (class name) | power consumption | Interaction |
 | --- | --- | --- | --- |

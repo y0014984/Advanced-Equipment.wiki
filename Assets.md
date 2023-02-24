@@ -7,3 +7,9 @@
 | ![AE3-Wiki-Asset-Images-Radar-Generator](https://user-images.githubusercontent.com/50139270/221139285-9a37f535-f10d-445a-a9b1-1feeb866ab5c.png) | **Radar Generator** (Land_MobileRadar_01_generator_F_AE3) | 470 l (48 l) | 400 kW | none |
 | ![AE3-Wiki-Asset-Images-Diesel-Ground-Power-Unit](https://user-images.githubusercontent.com/50139270/221139368-6bbd0a4e-14a0-4f8f-86c6-913654e1391c.png) | **Diesel Ground Power Unit** (Land_DieselGroundPowerUnit_01_F_AE3) | 300 l (30 l) | 100 kW | none |
 | ![AE3-Wiki-Asset-Images-Power-Generator](https://user-images.githubusercontent.com/50139270/221139196-4a460f04-7997-4963-8df4-c2ecb8199cdb.png) | **Power Generator** (Land_PowerGenerator_F_AE3) | 300 l (30 l) | 100 kW | none |
+
+# Lamps
+| image | name (class name) | power consumption | Interaction |
+| --- | --- | --- | --- |
+| ![AE3-Wiki-Asset-Images-Portable-Lights-Single](https://user-images.githubusercontent.com/50139270/221143055-be878273-fd6b-4083-9a3f-669ffc6a5ba3.png) | **Portable Lights Single** (Land_PortableLight_single_F_AE3) | 150 W | dragable & loadable (size 2) |
+| ![AE3-Wiki-Asset-Images-Portable-Lights-Double](https://user-images.githubusercontent.com/50139270/221143827-5577b569-d703-4ce6-ba70-60e1a84c6960.png) | **Portable Lights Double** (Land_PortableLight_double_F_AE3) | 300 W (2x 150 W) | dragable & loadable (size 2) |

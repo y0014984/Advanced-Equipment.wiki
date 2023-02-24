@@ -32,6 +32,12 @@
 | --- | --- | --- | --- | --- | --- |
 | ![AE3-Wiki-Asset-Images-Rugged-Laptop](https://user-images.githubusercontent.com/50139270/221177420-bb8b38a6-35c6-4663-9d5e-65ae37da1602.png) | **Rugged Laptop** (Land_Laptop_03_black_F_AE3, Land_Laptop_03_olive_F_AE3, Land_Laptop_03_sand_F_AE3) | 10 W (0.1 W) | 100 Wh | 2x USB & 1x Network | carryable & loadable (size 1) & open/close & armaOS |
 
+# Routers
+| image | name (class name) | power consumption | Ports | Interaction |
+| --- | --- | --- | --- | --- |
+| ![AE3-Wiki-Asset-Images-Rugged-Router](https://user-images.githubusercontent.com/50139270/221182444-c109a538-a337-4a0f-a521-7d4b8cb3fc39.png) | **Rugged Router** (Land_Router_01_olive_F_AE3, Land_Router_01_black_F_AE3, Land_Router_01_sand_F_AE3) | 10 W | multiple network ports | carryable & loadable (size 1) |
+
+
 # Furniture
 | image | name (class name) | Interaction |
 | --- | --- | --- |

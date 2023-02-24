@@ -13,3 +13,5 @@
 | --- | --- | --- | --- |
 | ![AE3-Wiki-Asset-Images-Portable-Lights-Single](https://user-images.githubusercontent.com/50139270/221143055-be878273-fd6b-4083-9a3f-669ffc6a5ba3.png) | **Portable Lights Single** (Land_PortableLight_single_F_AE3) | 150 W | dragable & loadable (size 2) |
 | ![AE3-Wiki-Asset-Images-Portable-Lights-Double](https://user-images.githubusercontent.com/50139270/221143827-5577b569-d703-4ce6-ba70-60e1a84c6960.png) | **Portable Lights Double** (Land_PortableLight_double_F_AE3) | 300 W (2x 150 W) | dragable & loadable (size 2) |
+| ![AE3-Wiki-Asset-Images-Rugged-Portable-Lamp-Single](https://user-images.githubusercontent.com/50139270/221144229-f6cfe866-5db5-4349-85fd-ae282df819ba.png) | **Rugged Portable Lamp Single** (Land_PortableLight_02_single_yellow_F_AE3, Land_PortableLight_02_single_olive_F_AE3, Land_PortableLight_02_single_black_F_AE3, Land_PortableLight_02_single_sand_F_AE3) | 25 W | carryable & loadable (size 1) |
+

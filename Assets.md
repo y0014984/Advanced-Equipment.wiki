@@ -1,5 +1,4 @@
 # Generators
-
 | image | name (class name) | fuel capacity (consumption per hour) | power output | Interaction |
 | --- | --- | --- | --- | --- |
 | ![AE3-Wiki-Asset-Images-Rugged-Portable-Generator](https://user-images.githubusercontent.com/50139270/221138053-d4c16df3-5899-485e-aacf-76bf96d63e23.png) | **Rugged Portable Generator** (Land_PortableGenerator_01_F_AE3, Land_PortableGenerator_01_black_F_AE3, Land_PortableGenerator_01_sand_F_AE3) | 5 l (1.5 l) | 5 kW | dragable & loadable (size 4) |
@@ -16,4 +15,10 @@
 | ![AE3-Wiki-Asset-Images-Rugged-Portable-Lamp-Single](https://user-images.githubusercontent.com/50139270/221144229-f6cfe866-5db5-4349-85fd-ae282df819ba.png) | **Rugged Portable Lamp Single** (Land_PortableLight_02_single_yellow_F_AE3, Land_PortableLight_02_single_olive_F_AE3, Land_PortableLight_02_single_black_F_AE3, Land_PortableLight_02_single_sand_F_AE3) | 25 W | carryable & loadable (size 1) & 1 moveable lamp |
 | ![AE3-Wiki-Asset-Images-Rugged-Portable-Lamp-Double](https://user-images.githubusercontent.com/50139270/221145529-1f75c7fd-441a-4647-9354-883fc2681309.png) | **Rugged Portable Lamp Double** (Land_PortableLight_02_double_yellow_F_AE3, Land_PortableLight_02_double_olive_F_AE3, Land_PortableLight_02_double_black_F_AE3, Land_PortableLight_02_double_sand_F_AE3) | 50 W (2x 25 W) | drabable & loadable (size 2) & 2 moveable lamps |
 | ![AE3-Wiki-Asset-Images-Rugged-Portable-Lamp-Quad](https://user-images.githubusercontent.com/50139270/221146653-924979b6-5133-45d6-bb37-6731327c1298.png) | **Rugged Portable Lamp Quad** (Land_PortableLight_02_quad_yellow_F_AE3, Land_PortableLight_02_quad_olive_F_AE3, Land_PortableLight_02_quad_black_F_AE3, Land_PortableLight_02_quad_sand_F_AE3) | 100 W (4x 25 W) | drabable & loadable (size 2) & 4 moveable lamps |
+
+# Computers
+| image | name (class name) | power consumption (standby) | battery capacity | Ports | Interaction |
+| --- | --- | --- | --- |
+| | **Rugged Laptop** (Land_Laptop_03_black_F_AE3, Land_Laptop_03_olive_F_AE3, Land_Laptop_03_sand_F_AE3) | 10 W (0.1 W) | 100 Wh | 2x USB | carryable & loadable (size 1) & open/close |
+
 

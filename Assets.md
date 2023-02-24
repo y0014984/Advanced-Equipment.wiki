@@ -30,6 +30,6 @@
 # Computers
 | image | name (class name) | power consumption (standby) | battery capacity | Ports | Interaction |
 | --- | --- | --- | --- | --- | --- |
-| ![AE3-Wiki-Asset-Images-Rugged-Laptop](https://user-images.githubusercontent.com/50139270/221177420-bb8b38a6-35c6-4663-9d5e-65ae37da1602.png) | **Rugged Laptop** (Land_Laptop_03_black_F_AE3, Land_Laptop_03_olive_F_AE3, Land_Laptop_03_sand_F_AE3) | 10 W (0.1 W) | 100 Wh | 2x USB | carryable & loadable (size 1) & open/close & armaOS |
+| ![AE3-Wiki-Asset-Images-Rugged-Laptop](https://user-images.githubusercontent.com/50139270/221177420-bb8b38a6-35c6-4663-9d5e-65ae37da1602.png) | **Rugged Laptop** (Land_Laptop_03_black_F_AE3, Land_Laptop_03_olive_F_AE3, Land_Laptop_03_sand_F_AE3) | 10 W (0.1 W) | 100 Wh | 2x USB & 1x Network | carryable & loadable (size 1) & open/close & armaOS |
 
 

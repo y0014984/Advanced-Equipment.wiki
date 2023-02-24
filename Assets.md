@@ -32,4 +32,10 @@
 | --- | --- | --- | --- | --- | --- |
 | ![AE3-Wiki-Asset-Images-Rugged-Laptop](https://user-images.githubusercontent.com/50139270/221177420-bb8b38a6-35c6-4663-9d5e-65ae37da1602.png) | **Rugged Laptop** (Land_Laptop_03_black_F_AE3, Land_Laptop_03_olive_F_AE3, Land_Laptop_03_sand_F_AE3) | 10 W (0.1 W) | 100 Wh | 2x USB & 1x Network | carryable & loadable (size 1) & open/close & armaOS |
 
+# Furniture
+| image | name (class name) | Interaction |
+| --- | --- | --- |
+| ![AE3-Wiki-Asset-Images-Rugged-Portable-Desk](https://user-images.githubusercontent.com/50139270/221181705-af5b9d29-0277-485a-8cb4-6abb30671ce8.png) | ** Rugged Portable Desk** (Land_PortableDesk_01_olive_F_AE3, Land_PortableDesk_01_black_F_AE3, Land_PortableDesk_01_sand_F_AE3) | drabable & loadable (size 4) & open/close |
+| ![AE3-Wiki-Asset-Images-Rugged-Desk-Chair](https://user-images.githubusercontent.com/50139270/221182089-fd58d56d-8c5c-4098-82c8-7353dfe96f80.png) | **Rugged Desk Chair** (Land_DeskChair_01_olive_F_AE3, Land_DeskChair_01_black_F_AE3, Land_DeskChair_01_sand_F_AE3) | carryable & loadable (size 1) & sittable |
+
 

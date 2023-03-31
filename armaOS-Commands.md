@@ -9,16 +9,16 @@ There is a very good [website](http://www.crypto-it.net/eng/simple/index.html) e
 ## Command syntax
 
 ```
-crypto -a <ALGORITHM> -m <MODE> -k <KEY> <MESSAGE>
+crypto -a=<ALGORITHM> -m=<MODE> -k=<KEY> <MESSAGE>
 ```
 
 ## Parameter details
 
 | parameter | mandatory | option type | available options |
 | --- | --- | --- | --- |
-| `-a <ALGORITHM>` | yes | select from available options | `caesar` |
-| `-m <MODE>` | yes | select from available options | `encrypt` and `decrypt` |
-| `-k <KEY>` | yes | custom string, see algorithms for details | --- |
+| `-a=<ALGORITHM>` | yes | select from available options | `caesar` |
+| `-m=<MODE>` | yes | select from available options | `encrypt` and `decrypt` |
+| `-k=<KEY>` | yes | custom string, see algorithms for details | --- |
 | `<MESSAGE>` | yes | custom string | --- |
 
 ## Caesar algorithm
@@ -30,9 +30,9 @@ Keep in mind, all characters of the message to be encoded will be changed to upp
 Here's an example. Message to encode: HELLO WORLD
 
 ```
-admin@armaOS:/> crypto -a caesar -m encode -k 3 HELLO WORLD
+admin@armaOS:/> crypto -a=caesar -m=encode -k=3 HELLO WORLD
 KHOOR ZRUOG
-admin@armaOS:/> crypto -a caesar -m decode -k 3 KHOOR ZRUOG
+admin@armaOS:/> crypto -a=caesar -m=decode -k=3 KHOOR ZRUOG
 HELLO WORLD
 ```
 
@@ -42,15 +42,15 @@ The `crack` command is meant to be used in conjuction with the `crypto` command.
 ## Command syntax
 
 ```
-crack -a <ALGORITHM> -m <MODE> <MESSAGE>
+crack -a=<ALGORITHM> -m=<MODE> <MESSAGE>
 ```
 
 ## Parameter details
 
 | parameter | mandatory | option type | available options |
 | --- | --- | --- | --- |
-| `-a <ALGORITHM>` | only, if using `bruteforce` | select from available options | `caesar` |
-| `-m <MODE>` | yes | select from available options | `bruteforce` and `statistics` |
+| `-a=<ALGORITHM>` | only, if using `bruteforce` | select from available options | `caesar` |
+| `-m=<MODE>` | yes | select from available options | `bruteforce` and `statistics` |
 | `<MESSAGE>` | yes | custom string | --- |
 
 ## Example statistics mode
@@ -61,7 +61,7 @@ Original Message: THIS IS MY SECRET MESSAGE
 Encoded Message: WKLV LV PB VHFUHW PHVVDJH
 
 ```
-admin@armaOS:/> crack -m statistics WKLV LV PB VHFUHW PHVVDJH
+admin@armaOS:/> crack -m=statistics WKLV LV PB VHFUHW PHVVDJH
 Character 'B' found 1 times (Possible key, if this is an 'E': 23)
 Character 'D' found 1 times (Possible key, if this is an 'E': 25)
 Character 'F' found 1 times (Possible key, if this is an 'E': 1)
@@ -73,21 +73,21 @@ Character 'P' found 2 times (Possible key, if this is an 'E': 11)
 Character 'U' found 1 times (Possible key, if this is an 'E': 16)
 Character 'V' found 5 times (Possible key, if this is an 'E': 17)
 Character 'W' found 2 times (Possible key, if this is an 'E': 18)
-admin@armaOS:/> crypto -a caesar -m decode -k 17 WKLV LV PB VHFUHW PHVVDJH
+admin@armaOS:/> crypto -a=caesar -m=decode -k=17 WKLV LV PB VHFUHW PHVVDJH
 FTUE UE YK EQODQF YQEEMSQ
-admin@armaOS:/> crypto -a caesar -m decode -k 3 WKLV LV PB VHFUHW PHVVDJH
+admin@armaOS:/> crypto -a=caesar -m=decode -k=3 WKLV LV PB VHFUHW PHVVDJH
 THIS IS MY SECRET MESSAGE
 ```
 
 ## Example bruteforce mode
-Here's an example with the `bruteforce` mode. You need to add the `-a <ALGORITHM>` parameter because the possible key values depend on the chosen algorithm.
+Here's an example with the `bruteforce` mode. You need to add the `-a=<ALGORITHM>` parameter because the possible key values depend on the chosen algorithm.
 
 Original Message: THIS IS MY SECRET MESSAGE
 
 Encoded Message: WKLV LV PB VHFUHW PHVVDJH
 
 ```
-admin@armaOS:/> crack -m bruteforce -a caesar WKLV LV PB VHFUHW PHVVDJH
+admin@armaOS:/> crack -m=bruteforce -a=caesar WKLV LV PB VHFUHW PHVVDJH
 Test 1: VJKU KU OA UGETGV OGUUCIG
 Test 2: UIJT JT NZ TFDSFU NFTTBHF
 Test 3: THIS IS MY SECRET MESSAGE

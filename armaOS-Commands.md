@@ -4,7 +4,7 @@ There is a very good [website](http://www.crypto-it.net/eng/simple/index.html) e
 
 | algorithm | status | key type | allowed text characters |
 | --- | --- | --- | --- |
-| caesar | implemented | even integer | latin alphabet A-Z, only upper case, no numbers or symbols, no language specific characters like ö, é or ô |
+| caesar | implemented | integer | latin alphabet A-Z, only upper case, no numbers or symbols, no language specific characters like ö, é or ô |
 
 ## Command syntax
 

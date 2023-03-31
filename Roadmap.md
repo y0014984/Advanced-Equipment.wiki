@@ -7,9 +7,11 @@
 * add additional keyboard layouts and localisations
 * add file editor like vi or pico
 * add visable wires
-* add UI to texture feature from Arma 3 2.12
+* add UI to texture feature from Arma 3 2.12 --> in progress
 * add network apps
 * add new assets (other computers etc.)
+* add ability to start devices on mission start
+* add creation of encrypted files in editor
 
 
 # Previous planned features that are not implemented yet

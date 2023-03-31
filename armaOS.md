@@ -55,8 +55,8 @@ ArmaOS supports a variety of commands. Some of them are very familiar to linux u
 
 | command  | status | usage | function |
 | --- | --- | --- | --- |
-| crack | implemented | `crack -a [algorythm] -m [mode] [text]` | cracks encrypted messages |
-| crypto | implemented | `crypto -a [algorythm] -k [key] -m [mode] [text]` | encrypts/decrypts messages |
+| crack | implemented | `crack -a=[algorythm] -m=[mode] [text]` | cracks encrypted messages |
+| crypto | implemented | `crypto -a=[algorythm] -k=[key] -m=[mode] [text]` | encrypts/decrypts messages |
 
 ![20221122130330_1](https://user-images.githubusercontent.com/50139270/203309448-7111355c-fb75-4295-b085-dafa36e97e9f.jpg)
 

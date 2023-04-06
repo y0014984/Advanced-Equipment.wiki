@@ -22,22 +22,22 @@ crypto -a=<ALGORITHM> -m=<MODE> -k=<KEY> <MESSAGE>
 | `<MESSAGE>` | yes | custom string | --- |
 
 ## Caesar algorithm
-The caesar algorithm is very old and very simple. You shift every character by the key number to the right. For example: If the key is `3` and you want to encode a `B` you will get an `E` because this is the character 3 digits to the right in the latin alphabet.
+The caesar algorithm is very old and very simple. You shift every character by the key number to the right. For example: If the key is `3` and you want to encrypt a `B` you will get an `E` because this is the character 3 digits to the right in the latin alphabet.
 Because you can only use upper case latin alphabet you need to somehow adjust your messages according to that. This algorithm is meant to be easy crackable. You can do that in mind because of it's low complexity or with the `crack` command. 
-Keep in mind, all characters of the message to be encoded will be changed to upper case latin alphabet or a blank space. Also keep in mind that there are only 26 passible keys because that's the length of the alphabet. You can use higher numbers but the result will match a lower number.
+Keep in mind, all characters of the message to be encrypted will be changed to upper case latin alphabet or a blank space. Also keep in mind that there are only 26 passible keys because that's the length of the alphabet. You can use higher numbers but the result will match a lower number.
 
 ## Example
-Here's an example. Message to encode: HELLO WORLD
+Here's an example. Message to encrypt: HELLO WORLD
 
 ```
-admin@armaOS:/> crypto -a=caesar -m=encode -k=3 HELLO WORLD
+admin@armaOS:/> crypto -a=caesar -m=encrypt -k=3 HELLO WORLD
 KHOOR ZRUOG
-admin@armaOS:/> crypto -a=caesar -m=decode -k=3 KHOOR ZRUOG
+admin@armaOS:/> crypto -a=caesar -m=decrypt -k=3 KHOOR ZRUOG
 HELLO WORLD
 ```
 
 # crack
-The `crack` command is meant to be used in conjuction with the `crypto` command. The `crack` command currently implements two methods, that allow you to crack the `caesar` algorithm. With a `bruteforce` attack the `crack` command prints all possible key variants und you need to find the correct one by looking over it. This is quite easy because there are only 26 options. The second method is a `statistics` analysis. Because some characters are more common then others. The most common character for example in german is the `E` so it's very likely that the most frequent character in the encoded message corresponds to an `E`. From there it's quite easy to decrypt.`crack` is no real world linux command. It's meant to create gameplay options.
+The `crack` command is meant to be used in conjuction with the `crypto` command. The `crack` command currently implements two methods, that allow you to crack the `caesar` algorithm. With a `bruteforce` attack the `crack` command prints all possible key variants und you need to find the correct one by looking over it. This is quite easy because there are only 26 options. The second method is a `statistics` analysis. Because some characters are more common then others. The most common character for example in german is the `E` so it's very likely that the most frequent character in the encrypted message corresponds to an `E`. From there it's quite easy to decrypt.`crack` is no real world linux command. It's meant to create gameplay options.
 
 ## Command syntax
 
@@ -58,7 +58,7 @@ Here's an example with the `statistics` mode. Keep in mind, this mode doesn't ne
 
 Original Message: THIS IS MY SECRET MESSAGE
 
-Encoded Message: WKLV LV PB VHFUHW PHVVDJH
+Encrypted Message: WKLV LV PB VHFUHW PHVVDJH
 
 ```
 admin@armaOS:/> crack -m=statistics WKLV LV PB VHFUHW PHVVDJH
@@ -73,9 +73,9 @@ Character 'P' found 2 times (Possible key, if this is an 'E': 11)
 Character 'U' found 1 times (Possible key, if this is an 'E': 16)
 Character 'V' found 5 times (Possible key, if this is an 'E': 17)
 Character 'W' found 2 times (Possible key, if this is an 'E': 18)
-admin@armaOS:/> crypto -a=caesar -m=decode -k=17 WKLV LV PB VHFUHW PHVVDJH
+admin@armaOS:/> crypto -a=caesar -m=decrypt -k=17 WKLV LV PB VHFUHW PHVVDJH
 FTUE UE YK EQODQF YQEEMSQ
-admin@armaOS:/> crypto -a=caesar -m=decode -k=3 WKLV LV PB VHFUHW PHVVDJH
+admin@armaOS:/> crypto -a=caesar -m=decrypt -k=3 WKLV LV PB VHFUHW PHVVDJH
 THIS IS MY SECRET MESSAGE
 ```
 
@@ -84,7 +84,7 @@ Here's an example with the `bruteforce` mode. You need to add the `-a=<ALGORITHM
 
 Original Message: THIS IS MY SECRET MESSAGE
 
-Encoded Message: WKLV LV PB VHFUHW PHVVDJH
+Encrypted Message: WKLV LV PB VHFUHW PHVVDJH
 
 ```
 admin@armaOS:/> crack -m=bruteforce -a=caesar WKLV LV PB VHFUHW PHVVDJH
@@ -116,4 +116,4 @@ Test 25: XLMW MW QC WIGVIX QIWWEKI
 Test 26: WKLV LV PB VHFUHW PHVVDJH
 ```
 
-Check the lines one by one. You will recognize immediately the correct decoded message. So we found the correct message in Test 3. That means that the correct key is 3.
+Check the lines one by one. You will recognize immediately the correct decrypted message. So we found the correct message in Test 3. That means that the correct key is 3.

@@ -3,7 +3,7 @@
 * [y0014984|Sebastian](https://github.com/y0014984)
 
 # Code Contributors
-* ...
+* [JulesVerner](https://github.com/JulesVerner)
 
 # Translation Contributors
 * Bilibagga (Russian)

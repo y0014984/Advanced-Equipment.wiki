@@ -23,6 +23,10 @@ If you use `root` as username, this will enable the `root` user. The `root` user
 ![Eden-Editor-Module-Add-User](https://github.com/y0014984/Advanced-Equipment/assets/50139270/db6819af-2b48-474c-88b0-7d54e823e05e)
 
 
+https://github.com/y0014984/Advanced-Equipment/assets/50139270/98016bb6-c97b-4d2e-a741-bc46c9f22ab6
+
+
+
 ### addFile
 
 ### addDir

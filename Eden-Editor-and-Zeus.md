@@ -16,6 +16,12 @@ Advanced Equipment uses multiple modules to allow manipulating the starting cond
 ![Eden-Editor-Modules](https://github.com/y0014984/Advanced-Equipment/assets/50139270/748bc88c-23c9-4b48-9d76-b2b139548f6d)
 
 ### addUser
+When syncing the addUser module to a computer (the laptop for example), you will be able to log into this computer with the given username and password. 
+
+If you use `root` as username, this will enable the `root` user. The `root` user is the most powerful user and can do everything ignoring the current permissions on files and directories.
+
+![Eden-Editor-Module-Add-User](https://github.com/y0014984/Advanced-Equipment/assets/50139270/db6819af-2b48-474c-88b0-7d54e823e05e)
+
 
 ### addFile
 

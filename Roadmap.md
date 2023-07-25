@@ -1,3 +1,6 @@
+# Issues and Projects
+You will get a goot overview on what we are working at if you have a look into our [issues](https://github.com/y0014984/Advanced-Equipment/issues) and our [project](https://github.com/users/y0014984/projects/2).
+
 # Next Priority Features
 * add Arsenal support
 * allow putting laptop into backpack

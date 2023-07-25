@@ -124,3 +124,6 @@ if (_ae3OptsSuccess) then
    } forEach _ae3OptsThings;
 };
 ```
+
+# Examples
+You will find some useful examples on my Discord in the Channel [#ae3-code-examples](https://discord.com/channels/642405577221210120/1111902266262290432)

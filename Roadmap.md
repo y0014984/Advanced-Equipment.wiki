@@ -1,5 +1,5 @@
 # Next Priority Features
-* add Zeus and Arsenal support
+* add Arsenal support
 * allow putting laptop into backpack
 * set open/close state of assets in eden editor
 * add CAPSLOCK support
@@ -7,11 +7,9 @@
 * add additional keyboard layouts and localisations
 * add file editor like vi or pico
 * add visable wires
-* add UI to texture feature from Arma 3 2.12 --> in progress
 * add network apps
 * add new assets (other computers etc.)
 * add ability to start devices on mission start
-* add creation of encrypted files in editor
 
 
 # Previous planned features that are not implemented yet
@@ -30,7 +28,6 @@
 | Localization (all european) | planned |
 | custom ACE interaction icons | planned |
 | power LEDs on equipment | planned |
-| Eden Editor Modules usable in ZEUS | planned |
 | switch user (chuser) | planned |
 | terminal: tab completion | planned |
 | custom font to create a cursor block | planned |

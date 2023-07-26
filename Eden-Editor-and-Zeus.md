@@ -22,12 +22,12 @@ If you use `root` as username, this will enable the `root` user. The `root` user
 
 ![Eden-Editor-Module-Add-User](https://github.com/y0014984/Advanced-Equipment/assets/50139270/db6819af-2b48-474c-88b0-7d54e823e05e)
 
-
 https://github.com/y0014984/Advanced-Equipment/assets/50139270/98016bb6-c97b-4d2e-a741-bc46c9f22ab6
 
-
-
 ### addFile
+When syncing the addUser module to a computer (the laptop for example), the configured file will be added to the computers filesystem. If the path to the file (it's parent folders) does not exist then it will be created. The file content is text unless you don't check "is code?". In this case don't forget to define the 'execute' permissions for owner and others. The file owner does not necessesarily need to be an existing user, but the owner permissions are related to this user. The user can be created on a later point in time. Optionally, you can enable encryption. Choose the encryption algorithm to your liking ,for example caesar or columnar. Check that the given key (which ist the password) meets the requirements of the chosen algorithm. The caesar algorithm for example needs a number between 1 and 26 whereas the the columnar algorithm accepts all characters but has a minimal length of 2 characters.
+
+![Eden-Editor-Module-Add-File](https://github.com/y0014984/Advanced-Equipment/assets/50139270/887baff4-6d2c-41a1-92d0-c63917369eb3)
 
 ### addDir
 

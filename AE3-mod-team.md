@@ -1,4 +1,7 @@
-# Core Team
+# Current Maintenance and Development
+* [Root/A3-Root/xMidnightSnowx](https://github.com/A3-Root)
+
+# Former Core Team
 * [GermanHydrogen/Wasserstoff](https://github.com/GermanHydrogen)
 * [y0014984|Sebastian](https://github.com/y0014984)
 

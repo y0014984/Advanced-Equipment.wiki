@@ -23,7 +23,7 @@ cd [PATH]                   # Change directory
 cat FILE                    # Display file contents
 mkdir PATH                  # Create directory
 rm PATH                     # Delete file/directory
-touch FILE [CONTENT]        # Create file
+touch FILE                  # Create file
 
 ipconfig                    # Show network configuration
 ping IP                     # Test network connectivity
